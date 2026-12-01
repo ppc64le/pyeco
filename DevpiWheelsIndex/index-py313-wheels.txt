@@ -1,4 +1,5 @@
 apache-tvm-ffi==0.1.13.post3
+apache-tvm-ffi==0.1.15.post2
 argon2-cffi-bindings==21.2.0
 argon2-cffi-bindings==21.2.0+ppc64le2
 argon2-cffi-bindings==25.1.0
@@ -10,6 +11,7 @@ array-record==0.8.2+ppc64le1
 array-record==0.8.3
 array-record==0.8.3+ppc64le1
 asyncpg==0.31.0
+asyncpg==0.32.0
 av==13.1.0
 av==13.1.0+ppc64le1
 av==14.0.1
@@ -36,6 +38,7 @@ blis==1.3.0
 blis==1.3.0+ppc64le1
 blis==1.3.3
 blis==1.3.3+ppc64le1
+blis==1.3.4
 bottleneck==1.3.5
 bottleneck==1.3.5+ppc64le1
 bottleneck==1.3.8
@@ -94,6 +97,8 @@ clawpack==5.12.0
 clawpack==5.12.0+ppc64le1
 clevercsv==0.8.5
 clickhouse-connect==0.7.19
+clickhouse-connect==1.12.0
+clickhouse-connect==1.6.0
 confluent-kafka==2.10.0
 confluent-kafka==2.10.0+ppc64le1
 contourpy==1.0.5
@@ -158,6 +163,8 @@ cx-oracle==8.3.0
 cx-Oracle==8.3.0
 cx-oracle==8.3.0+ppc64le2
 cykhash==2.0.0
+cymem==2.0.13
+cymem==2.0.16
 cymem==2.0.7
 cymem==2.0.7+ppc64le1
 cysignals==1.11.4
@@ -211,6 +218,7 @@ ephem==4.1.5
 ephem==4.1.5+ppc64le1
 ephem==4.2
 ephem==4.2+ppc64le1
+faiss-cpu==1.13.2
 faiss-cpu==1.9.0.post1
 fastavro==1.12.1
 fastavro==1.12.1+ppc64le1
@@ -291,6 +299,8 @@ grpcio==1.82.0
 grpcio==1.82.1
 grpcio==1.83.0
 grpcio==1.84.0
+grpcio==1.85.0
+grpcio==1.85.1
 h5py==3.15.0
 h5py==3.15.0+ppc64le1
 h5py==3.15.1
@@ -404,6 +414,7 @@ llvmlite==0.46.0+ppc64le1
 llvmlite==0.47.0
 llvmlite==0.47.0+ppc64le1
 llvmlite==0.49.0
+llvmlite==0.50.0
 lxml==6.0.2
 lxml==6.0.2+ppc64le1
 lxml==6.1.0
@@ -545,6 +556,7 @@ numpy==2.5.0
 numpy==2.5.1
 numpy==2.5.2
 numpy==2.5.3
+numpy==2.5.4
 onigurumacffi==1.5.0
 onnx==1.17.0
 onnx==1.17.0+ppc64le1
@@ -582,6 +594,7 @@ opencv-python==4.13.0.92+ppc64le1
 opencv-python==5.0.0.93
 oracledb==2.5.1
 oracledb==2.5.1+ppc64le1
+oracledb==4.0.1
 orjson==3.12.0
 ormsgpack==1.10.0
 ormsgpack==1.10.0+ppc64le1
@@ -616,6 +629,7 @@ pandas==3.0.2+ppc64le1
 pandas==3.0.3
 pandas==3.0.3+ppc64le1
 pandas==3.0.5
+pandas==3.1.0
 persistent==6.1.1
 persistent==6.1.1+ppc64le1
 persistent==6.5
@@ -820,6 +834,7 @@ scikit-learn==1.7.2+ppc64le1
 scikit-learn==1.8.0
 scikit-learn==1.8.0+ppc64le1
 scikit-learn==1.9.0
+scikit-learn==1.9.1
 scikit-network==0.33.5
 scipy==1.13.0
 scipy==1.13.1
@@ -883,6 +898,7 @@ snowflake-connector-python==4.3.0
 snowflake-connector-python==4.3.0+ppc64le1
 snowflake-connector-python==4.4.0
 snowflake-connector-python==4.4.0+ppc64le1
+snowflake-connector-python==4.8.0
 spacy==3.8.7
 spacy==3.8.7+ppc64le1
 sqlalchemy==2.0.50
@@ -902,6 +918,7 @@ tesserocr==2.10.0+ppc64le1
 tesserocr==2.9.0
 tesserocr==2.9.1
 tesserocr==2.9.1+ppc64le1
+thinc==8.3.13
 thinc==8.3.6
 thinc==8.3.6+ppc64le1
 tiktoken==0.12.0
@@ -991,6 +1008,7 @@ tree-sitter==0.25.2+ppc64le1
 tree-sitter==0.26.0
 tree-sitter==0.26.0+ppc64le1
 triton==3.6.0
+triton==3.7.1
 ujson==5.10.0
 ujson==5.10.0+ppc64le1
 ujson==5.11.0
@@ -1001,6 +1019,7 @@ ujson==5.12.1
 ujson==5.12.1+ppc64le1
 ujson==5.13.0
 ujson==5.13.0+ppc64le1
+ujson==6.0.0
 unicodedata2==15.1.0
 unicodedata2==15.1.0+ppc64le1
 unicodedata2==16.0.0
@@ -1010,6 +1029,7 @@ unicodedata2==17.0.0+ppc64le1
 uvloop==0.21.0
 uvloop==0.21.0+ppc64le1
 uvloop==0.22.1
+uvloop==0.23.0
 vllm==0.11.1+cpu
 vllm==0.11.1+cpuppc64le1
 vllm==0.18.1+cpu
