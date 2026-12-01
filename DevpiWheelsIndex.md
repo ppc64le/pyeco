@@ -1,7 +1,7 @@
 # DevPi Wheels Index
 ---
-### Last Updated On: November 12, 2026
-### Last CVE Scanned On: November 12, 2026
+### Last Updated On: December 01, 2026
+### Last CVE Scanned On: November 20, 2026
 ----
 
 ### abseil-cpp
@@ -344,6 +344,13 @@
 | apache_airflow-3.0.2+ppc64le1-py3-none-any.whl | `Apache-2.0` | `GHSA-273c-4g26-4jpm`, `GHSA-4fhm-p86v-hwpx`, `GHSA-4g48-54q2-fg7q`, `GHSA-4m3h-wp5w-5hqh`, `GHSA-5g2w-9f8g-g5q7`, `GHSA-7c2f-r6gc-h92h`, `GHSA-8x34-9q3v-h7g8`, `GHSA-c92r-g8j5-vhcx`, `GHSA-gfw7-2v73-69wg`, `GHSA-gp5f-cx7h-8q6f`, `GHSA-j86x-fwp2-qh7v`, `GHSA-p3v3-229h-mc63`, `GHSA-phv5-vq5p-qhp7`, `GHSA-q2hg-643c-gw8h`, `GHSA-r7vr-m4jw-r794`, `GHSA-v3c9-j6h9-66v4`, `GHSA-w7rc-q6cm-f5gm`, `GHSA-x3fv-96qh-67m7` |
 
 ----
+- **apache-airflow==3.3.2**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| apache_airflow-3.3.2-py3-none-any.whl | `Apache-2.0`, `OFL-1.1` | N.A |
+
+----
 
 ### apache-tvm-ffi
 - **apache-tvm-ffi==0.1.10**
@@ -379,6 +386,13 @@
 | Wheel File | License | CVE IDs |
 |:-----------|:-------|:--------|
 | apache_tvm_ffi-0.1.13.post3-cp310-cp310-manylinux_2_34_ppc64le.whl<br>apache_tvm_ffi-0.1.13.post3-cp311-cp311-manylinux_2_34_ppc64le.whl<br>apache_tvm_ffi-0.1.13.post3-cp312-cp312-manylinux_2_34_ppc64le.whl<br>apache_tvm_ffi-0.1.13.post3-cp313-cp313-manylinux_2_34_ppc64le.whl<br>apache_tvm_ffi-0.1.13.post3-cp314-cp314-manylinux_2_34_ppc64le.whl | `Apache-2.0`,<br>`BSD-3-Clause`, `FSFUL`,<br>`FSFULLR`, `FSFULLRWD`,<br>`GPL-2.0-or-later WITH Autoconf-exception-generic`,<br>`GPL-2.0-or-later WITH Libtool-exception`,<br>`GPL-3.0-or-later`,<br>`GPL-3.0-or-later WITH Autoconf-exception-generic-3.0`,<br>`X11` | N.A |
+
+----
+- **apache-tvm-ffi==0.1.15.post2**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| apache_tvm_ffi-0.1.15.post2-cp311-cp311-manylinux_2_34_ppc64le.whl<br>apache_tvm_ffi-0.1.15.post2-cp312-cp312-manylinux_2_34_ppc64le.whl<br>apache_tvm_ffi-0.1.15.post2-cp313-cp313-manylinux_2_34_ppc64le.whl<br>apache_tvm_ffi-0.1.15.post2-cp314-cp314-manylinux_2_34_ppc64le.whl | `Apache-2.0`,<br>`BSD-3-Clause`, `FSFUL`,<br>`FSFULLR`, `FSFULLRWD`,<br>`GPL-2.0-or-later WITH Autoconf-exception-generic`,<br>`GPL-2.0-or-later WITH Libtool-exception`,<br>`GPL-3.0-or-later`,<br>`GPL-3.0-or-later WITH Autoconf-exception-generic-3.0`,<br>`X11` | N.A |
 
 ----
 - **apache-tvm-ffi==0.1.9**
@@ -439,6 +453,13 @@
 | Wheel File | License | CVE IDs |
 |:-----------|:-------|:--------|
 | argon2_cffi_bindings-25.1.0+ppc64le1-cp310-abi3-manylinux_2_34_ppc64le.whl<br>argon2_cffi_bindings-25.1.0+ppc64le1-cp311-abi3-manylinux_2_34_ppc64le.whl<br>argon2_cffi_bindings-25.1.0+ppc64le1-cp312-abi3-manylinux_2_34_ppc64le.whl<br>argon2_cffi_bindings-25.1.0+ppc64le1-cp313-abi3-manylinux_2_34_ppc64le.whl<br>argon2_cffi_bindings-25.1.0+ppc64le1-cp314-abi3-manylinux_2_34_ppc64le.whl<br>argon2_cffi_bindings-25.1.0+ppc64le1-cp39-abi3-manylinux_2_34_ppc64le.whl | `CC0-1.0`, `MIT` | N.A |
+
+----
+- **argon2-cffi-bindings==26.1.0**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| argon2_cffi_bindings-26.1.0-cp310-abi3-manylinux_2_34_ppc64le.manylinux_2_39_ppc64le.whl<br>argon2_cffi_bindings-26.1.0-cp310-abi3-manylinux_2_34_ppc64le.whl | `CC0-1.0`, `MIT` | N.A |
 
 ----
 
@@ -536,6 +557,13 @@
 | Wheel File | License | CVE IDs |
 |:-----------|:-------|:--------|
 | asyncpg-0.31.0-cp310-cp310-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl<br>asyncpg-0.31.0-cp310-cp310-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl<br>asyncpg-0.31.0-cp311-cp311-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl<br>asyncpg-0.31.0-cp311-cp311-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl<br>asyncpg-0.31.0-cp312-cp312-manylinux_2_34_ppc64le.whl<br>asyncpg-0.31.0-cp313-cp313-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl<br>asyncpg-0.31.0-cp313-cp313-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl<br>asyncpg-0.31.0-cp314-cp314-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl<br>asyncpg-0.31.0-cp314-cp314-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl | `Apache-2.0`, `PSF-2.0` | N.A |
+
+----
+- **asyncpg==0.32.0**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| asyncpg-0.32.0-cp311-cp311-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl<br>asyncpg-0.32.0-cp312-cp312-manylinux_2_34_ppc64le.whl<br>asyncpg-0.32.0-cp313-cp313-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl<br>asyncpg-0.32.0-cp314-cp314-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl | `Apache-2.0`, `PSF-2.0` | N.A |
 
 ----
 
@@ -1069,6 +1097,15 @@
 
 ----
 
+### azure-storage-common-cpp
+- **azure-storage-common-cpp==12.14.0**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| azure_storage_common_cpp-12.14.0-py3-none-manylinux_2_39_ppc64le.whl | `0BSD`, `Apache-2.0`,<br>`BSD-2-Clause`,<br>`BSD-2-Clause-Views`,<br>`BSD-3-Clause`,<br>`BSD-3-Clause OR GPL-2.0-only`,<br>`BSD-4-Clause`,<br>`CC0-1.0`, `curl`,<br>`FSFAP`, `FSFUL`,<br>`FSFULLR`,<br>`GPL-2.0-or-later`,<br>`GPL-3.0-or-later`,<br>`HPND`,<br>`LGPL-2.0-or-later`,<br>`LGPL-2.1-or-later`,<br>`LGPL-3.0-or-later`,<br>`libselinux-1.0`, `MIT`,<br>`MIT-CMU`, `OLDAP-2.8` | N.A |
+
+----
+
 ### backports-functools-lru-cache
 - **backports-functools-lru-cache==2.0.0**
 
@@ -1216,6 +1253,13 @@
 | Wheel File | License | CVE IDs |
 |:-----------|:-------|:--------|
 | blis-1.3.3+ppc64le1-cp310-cp310-manylinux_2_34_ppc64le.whl<br>blis-1.3.3+ppc64le1-cp311-cp311-manylinux_2_34_ppc64le.whl<br>blis-1.3.3+ppc64le1-cp312-cp312-manylinux_2_34_ppc64le.whl<br>blis-1.3.3+ppc64le1-cp313-cp313-manylinux_2_34_ppc64le.whl<br>blis-1.3.3+ppc64le1-cp314-cp314-manylinux_2_34_ppc64le.whl<br>blis-1.3.3+ppc64le1-cp39-cp39-manylinux_2_34_ppc64le.whl | `BSD-3-Clause` | N.A |
+
+----
+- **blis==1.3.4**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| blis-1.3.4-cp311-cp311-manylinux_2_34_ppc64le.whl<br>blis-1.3.4-cp312-cp312-manylinux_2_34_ppc64le.whl<br>blis-1.3.4-cp313-cp313-manylinux_2_34_ppc64le.whl<br>blis-1.3.4-cp314-cp314-manylinux_2_34_ppc64le.whl | `BSD-3-Clause` | N.A |
 
 ----
 
@@ -2057,6 +2101,20 @@
 | clickhouse_connect-0.7.19-cp310-cp310-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl<br>clickhouse_connect-0.7.19-cp311-cp311-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl<br>clickhouse_connect-0.7.19-cp312-cp312-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl<br>clickhouse_connect-0.7.19-cp313-cp313-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl<br>clickhouse_connect-0.7.19-cp314-cp314-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl | `Apache-2.0` | N.A |
 
 ----
+- **clickhouse-connect==1.12.0**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| clickhouse_connect-1.12.0-cp311-cp311-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl<br>clickhouse_connect-1.12.0-cp312-cp312-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl<br>clickhouse_connect-1.12.0-cp313-cp313-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl<br>clickhouse_connect-1.12.0-cp314-cp314-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl | `Apache-2.0` | N.A |
+
+----
+- **clickhouse-connect==1.6.0**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| clickhouse_connect-1.6.0-cp311-cp311-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl<br>clickhouse_connect-1.6.0-cp312-cp312-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl<br>clickhouse_connect-1.6.0-cp313-cp313-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl<br>clickhouse_connect-1.6.0-cp314-cp314-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl | `Apache-2.0` | N.A |
+
+----
 
 ### cloudpickle
 - **cloudpickle==3.0.0**
@@ -2638,7 +2696,7 @@
 
 | Wheel File | License | CVE IDs |
 |:-----------|:-------|:--------|
-| cx_Oracle-8.3.0-cp312-cp312-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl<br>cx_Oracle-8.3.0-cp313-cp313-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl<br>cx_Oracle-8.3.0-cp314-cp314-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl | `BSD-3-Clause` | N.A |
+| cx_Oracle-8.3.0-cp311-cp311-manylinux_2_34_ppc64le.whl<br>cx_Oracle-8.3.0-cp312-cp312-manylinux_2_34_ppc64le.whl<br>cx_Oracle-8.3.0-cp312-cp312-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl<br>cx_Oracle-8.3.0-cp313-cp313-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl<br>cx_Oracle-8.3.0-cp314-cp314-manylinux_2_34_ppc64le.whl<br>cx_Oracle-8.3.0-cp314-cp314-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl | `BSD-3-Clause` | N.A |
 
 ----
 
@@ -2652,6 +2710,20 @@
 ----
 
 ### cymem
+- **cymem==2.0.13**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| cymem-2.0.13-cp311-cp311-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl<br>cymem-2.0.13-cp312-cp312-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl<br>cymem-2.0.13-cp313-cp313-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl<br>cymem-2.0.13-cp314-cp314-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl | `MIT` | N.A |
+
+----
+- **cymem==2.0.16**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| cymem-2.0.16-cp311-cp311-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl<br>cymem-2.0.16-cp312-cp312-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl<br>cymem-2.0.16-cp313-cp313-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl<br>cymem-2.0.16-cp314-cp314-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl | `MIT` | N.A |
+
+----
 - **cymem==2.0.7**
 
 | Wheel File | License | CVE IDs |
@@ -3007,6 +3079,13 @@
 | Wheel File | License | CVE IDs |
 |:-----------|:-------|:--------|
 | distributed-2026.1.0-py3-none-any.whl | `BSD-3-Clause`, `MIT`,<br>`Python-2.0` | N.A |
+
+----
+- **distributed==2026.3.0**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| distributed-2026.3.0-py3-none-any.whl | `BSD-3-Clause`, `MIT`,<br>`Python-2.0` | N.A |
 
 ----
 
@@ -3491,6 +3570,13 @@
 ----
 
 ### faiss-cpu
+- **faiss-cpu==1.13.2**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| faiss_cpu-1.13.2-cp312-abi3-manylinux_2_39_ppc64le.whl<br>faiss_cpu-1.13.2-cp313-abi3-manylinux_2_39_ppc64le.whl<br>faiss_cpu-1.13.2-cp314-abi3-manylinux_2_39_ppc64le.whl | `BSD-3-Clause`, `HPND`,<br>`MIT` | N.A |
+
+----
 - **faiss-cpu==1.9.0.post1**
 
 | Wheel File | License | CVE IDs |
@@ -4766,6 +4852,20 @@
 | Wheel File | License | CVE IDs |
 |:-----------|:-------|:--------|
 | grpcio-1.84.0-cp310-cp310-manylinux_2_34_ppc64le.whl<br>grpcio-1.84.0-cp311-cp311-manylinux_2_34_ppc64le.whl<br>grpcio-1.84.0-cp312-cp312-manylinux_2_34_ppc64le.whl<br>grpcio-1.84.0-cp312-cp312-manylinux_2_39_ppc64le.whl<br>grpcio-1.84.0-cp313-cp313-manylinux_2_39_ppc64le.whl<br>grpcio-1.84.0-cp314-cp314-manylinux_2_34_ppc64le.whl<br>grpcio-1.84.0-cp314-cp314-manylinux_2_39_ppc64le.whl | `Apache-2.0`,<br>`BSD-3-Clause`, `MPL-2.0` | N.A |
+
+----
+- **grpcio==1.85.0**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| grpcio-1.85.0-cp311-cp311-manylinux_2_34_ppc64le.whl<br>grpcio-1.85.0-cp312-cp312-manylinux_2_34_ppc64le.whl<br>grpcio-1.85.0-cp312-cp312-manylinux_2_39_ppc64le.whl<br>grpcio-1.85.0-cp313-cp313-manylinux_2_34_ppc64le.whl<br>grpcio-1.85.0-cp313-cp313-manylinux_2_39_ppc64le.whl<br>grpcio-1.85.0-cp314-cp314-manylinux_2_34_ppc64le.whl<br>grpcio-1.85.0-cp314-cp314-manylinux_2_39_ppc64le.whl | `Apache-2.0`,<br>`BSD-3-Clause`, `MPL-2.0` | N.A |
+
+----
+- **grpcio==1.85.1**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| grpcio-1.85.1-cp311-cp311-manylinux_2_34_ppc64le.whl<br>grpcio-1.85.1-cp312-cp312-manylinux_2_34_ppc64le.whl<br>grpcio-1.85.1-cp312-cp312-manylinux_2_39_ppc64le.whl<br>grpcio-1.85.1-cp313-cp313-manylinux_2_34_ppc64le.whl<br>grpcio-1.85.1-cp313-cp313-manylinux_2_39_ppc64le.whl<br>grpcio-1.85.1-cp314-cp314-manylinux_2_34_ppc64le.whl<br>grpcio-1.85.1-cp314-cp314-manylinux_2_39_ppc64le.whl | `Apache-2.0`,<br>`BSD-3-Clause`, `MPL-2.0` | N.A |
 
 ----
 
@@ -7115,6 +7215,20 @@
 ----
 
 ### litellm
+- **litellm==1.106.5**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| litellm-1.106.5-cp310-abi3-manylinux_2_34_ppc64le.whl | `0BSD`, `Apache-2.0`,<br>`Apache-2.0 OR MIT`,<br>`Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT`,<br>`BSD-2-Clause`,<br>`BSD-3-Clause`,<br>`BSL-1.0`, `CC0-1.0`,<br>`LGPL-2.1-or-later`,<br>`LLVM-exception`, `MIT`,<br>`MIT OR Apache-2.0`,<br>`Unlicense` | N.A |
+
+----
+- **litellm==1.106.6**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| litellm-1.106.6-cp310-abi3-manylinux_2_34_ppc64le.whl | `0BSD`, `Apache-2.0`,<br>`Apache-2.0 OR MIT`,<br>`Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT`,<br>`BSD-2-Clause`,<br>`BSD-3-Clause`,<br>`BSL-1.0`, `CC0-1.0`,<br>`LGPL-2.1-or-later`,<br>`LLVM-exception`, `MIT`,<br>`MIT OR Apache-2.0`,<br>`Unlicense` | N.A |
+
+----
 - **litellm==1.93.0**
 
 | Wheel File | License | CVE IDs |
@@ -7314,7 +7428,7 @@
 
 | Wheel File | License | CVE IDs |
 |:-----------|:-------|:--------|
-| llvmlite-0.47.0-cp310-cp310-manylinux_2_34_ppc64le.whl<br>llvmlite-0.47.0-cp311-cp311-manylinux_2_34_ppc64le.whl<br>llvmlite-0.47.0-cp312-cp312-manylinux_2_34_ppc64le.whl<br>llvmlite-0.47.0-cp313-cp313-manylinux_2_34_ppc64le.whl<br>llvmlite-0.47.0-cp314-cp314-manylinux_2_34_ppc64le.whl | `Apache-2.0 WITH LLVM-exception`,<br>`BSD-2-Clause` | N.A |
+| llvmlite-0.47.0-cp310-cp310-manylinux_2_34_ppc64le.whl<br>llvmlite-0.47.0-cp311-cp311-manylinux_2_34_ppc64le.whl<br>llvmlite-0.47.0-cp312-cp312-manylinux_2_34_ppc64le.whl<br>llvmlite-0.47.0-cp312-cp312-manylinux_2_39_ppc64le.whl<br>llvmlite-0.47.0-cp313-cp313-manylinux_2_34_ppc64le.whl<br>llvmlite-0.47.0-cp313-cp313-manylinux_2_39_ppc64le.whl<br>llvmlite-0.47.0-cp314-cp314-manylinux_2_34_ppc64le.whl<br>llvmlite-0.47.0-cp314-cp314-manylinux_2_39_ppc64le.whl | `Apache-2.0`,<br>`Apache-2.0 WITH LLVM-exception`,<br>`BSD-2-Clause`,<br>`LLVM-exception` | N.A |
 
 ----
 - **llvmlite==0.47.0+ppc64le1**
@@ -7328,7 +7442,14 @@
 
 | Wheel File | License | CVE IDs |
 |:-----------|:-------|:--------|
-| llvmlite-0.49.0-cp310-cp310-manylinux_2_34_ppc64le.whl<br>llvmlite-0.49.0-cp311-cp311-manylinux_2_34_ppc64le.whl<br>llvmlite-0.49.0-cp312-cp312-manylinux_2_34_ppc64le.whl<br>llvmlite-0.49.0-cp313-cp313-manylinux_2_34_ppc64le.whl<br>llvmlite-0.49.0-cp314-cp314-manylinux_2_34_ppc64le.whl | `Apache-2.0 WITH LLVM-exception`,<br>`BSD-2-Clause` | N.A |
+| llvmlite-0.49.0-cp310-cp310-manylinux_2_34_ppc64le.whl<br>llvmlite-0.49.0-cp311-cp311-manylinux_2_34_ppc64le.whl<br>llvmlite-0.49.0-cp312-cp312-manylinux_2_34_ppc64le.whl<br>llvmlite-0.49.0-cp312-cp312-manylinux_2_39_ppc64le.whl<br>llvmlite-0.49.0-cp313-cp313-manylinux_2_34_ppc64le.whl<br>llvmlite-0.49.0-cp313-cp313-manylinux_2_39_ppc64le.whl<br>llvmlite-0.49.0-cp314-cp314-manylinux_2_34_ppc64le.whl<br>llvmlite-0.49.0-cp314-cp314-manylinux_2_39_ppc64le.whl | `Apache-2.0`,<br>`Apache-2.0 WITH LLVM-exception`,<br>`BSD-2-Clause`,<br>`LLVM-exception` | N.A |
+
+----
+- **llvmlite==0.50.0**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| llvmlite-0.50.0-cp312-cp312-manylinux_2_39_ppc64le.whl<br>llvmlite-0.50.0-cp313-cp313-manylinux_2_39_ppc64le.whl<br>llvmlite-0.50.0-cp314-cp314-manylinux_2_39_ppc64le.whl | `Apache-2.0`,<br>`Apache-2.0 WITH LLVM-exception`,<br>`BSD-2-Clause`,<br>`LLVM-exception` | N.A |
 
 ----
 
@@ -8396,6 +8517,13 @@
 | nodejs_wheel_binaries-22.20.0+ppc64le1-py2.py3-none-linux_ppc64le.whl | `Apache-2.0`,<br>`Apache-2.0 OR EPL-1.0`,<br>`Artistic-2.0`,<br>`BlueOak-1.0.0`,<br>`BSD-2-Clause`,<br>`BSD-2-Clause OR Apache-2.0`,<br>`BSD-3-Clause`,<br>`BSD-3-Clause OR Apache-2.0`,<br>`BSD-3-Clause-Clear`,<br>`BSD-Source-Code`,<br>`CC-BY-3.0`,<br>`CC-BY-SA-4.0`,<br>`CC0-1.0`,<br>`GPL-1.0-or-later`,<br>`GPL-2.0-only WITH Classpath-exception-2.0 OR CDDL-1.1`,<br>`GPL-3.0-only`, `ISC`,<br>`ISC OR MIT`, `JSON`,<br>`LGPL-2.0-or-later`,<br>`LGPL-2.1-or-later`,<br>`MIT`,<br>`MIT OR Apache-2.0`,<br>`MIT-0`, `MIT-Wu`,<br>`MPL-1.0`, `OpenSSL`,<br>`Swift-exception`,<br>`u-boot-exception-2.0`,<br>`WTFPL`,<br>`WxWindows-exception-3.1`,<br>`Zlib` | `CVE-2025-55130`, `CVE-2025-55131`, `CVE-2025-55132`, `CVE-2025-59465`, `CVE-2025-59466`, `CVE-2026-21637`, `CVE-2026-21710`, `CVE-2026-21713`, `CVE-2026-21714`, `CVE-2026-21715`, `CVE-2026-21716`, `CVE-2026-21717` |
 
 ----
+- **nodejs-wheel-binaries==24.22.1**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| nodejs_wheel_binaries-24.22.1-py2.py3-none-manylinux_2_34_ppc64le.whl | `Apache-2.0`,<br>`Apache-2.0 OR EPL-1.0`,<br>`Artistic-2.0`,<br>`BlueOak-1.0.0`,<br>`BSD-2-Clause`,<br>`BSD-2-Clause OR Apache-2.0`,<br>`BSD-3-Clause`,<br>`BSD-3-Clause OR Apache-2.0`,<br>`BSD-Source-Code`,<br>`CC-BY-3.0`, `CC0-1.0`,<br>`GPL-2.0-only WITH Classpath-exception-2.0 OR CDDL-1.1`,<br>`GPL-3.0-only`, `ISC`,<br>`ISC OR MIT`, `JSON`,<br>`MIT`,<br>`MIT OR Apache-2.0`,<br>`OpenSSL`,<br>`Swift-exception`,<br>`u-boot-exception-2.0`,<br>`WxWindows-exception-3.1`,<br>`Zlib` | `CVE-2026-123828`, `CVE-2026-123829`, `CVE-2026-123862`, `CVE-2026-123863`, `CVE-2026-123864`, `CVE-2026-123865`, `CVE-2026-123866`, `CVE-2026-123867`, `CVE-2026-123868`, `CVE-2026-123871`, `CVE-2026-123872`, `CVE-2026-123874`, `CVE-2026-123875`, `CVE-2026-123877`, `CVE-2026-126051` |
+
+----
 
 ### notebook
 - **notebook==6.5.4**
@@ -8574,7 +8702,7 @@
 
 | Wheel File | License | CVE IDs |
 |:-----------|:-------|:--------|
-| numba-0.65.1-cp310-cp310-manylinux_2_34_ppc64le.whl<br>numba-0.65.1-cp311-cp311-manylinux_2_34_ppc64le.whl<br>numba-0.65.1-cp312-cp312-manylinux_2_34_ppc64le.whl<br>numba-0.65.1-cp313-cp313-manylinux_2_34_ppc64le.whl<br>numba-0.65.1-cp314-cp314-manylinux_2_34_ppc64le.whl | `0BSD`, `BSD-2-Clause`,<br>`BSD-3-Clause`,<br>`BSD-4-Clause`,<br>`CC-BY-4.0`,<br>`GPL-2.0-or-later`,<br>`GPL-3.0-or-later`,<br>`LGPL-2.0-or-later`,<br>`MIT`, `Python-2.0` | N.A |
+| numba-0.65.1-cp310-cp310-manylinux_2_34_ppc64le.whl<br>numba-0.65.1-cp311-cp311-manylinux_2_34_ppc64le.whl<br>numba-0.65.1-cp312-cp312-manylinux_2_34_ppc64le.whl<br>numba-0.65.1-cp312-cp312-manylinux_2_39_ppc64le.whl<br>numba-0.65.1-cp313-cp313-manylinux_2_34_ppc64le.whl<br>numba-0.65.1-cp313-cp313-manylinux_2_39_ppc64le.whl<br>numba-0.65.1-cp314-cp314-manylinux_2_34_ppc64le.whl<br>numba-0.65.1-cp314-cp314-manylinux_2_39_ppc64le.whl | `0BSD`, `BSD-2-Clause`,<br>`BSD-3-Clause`,<br>`BSD-4-Clause`,<br>`CC-BY-4.0`,<br>`GPL-2.0-or-later`,<br>`GPL-3.0-or-later`,<br>`HPND`,<br>`LGPL-2.0-or-later`,<br>`MIT`, `Python-2.0` | N.A |
 
 ----
 - **numba==0.65.1+ppc64le1**
@@ -9099,6 +9227,13 @@
 | numpy-2.5.3-cp312-cp312-manylinux_2_34_ppc64le.whl<br>numpy-2.5.3-cp312-cp312-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl<br>numpy-2.5.3-cp313-cp313-manylinux_2_34_ppc64le.whl<br>numpy-2.5.3-cp313-cp313-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl<br>numpy-2.5.3-cp314-cp314-manylinux_2_34_ppc64le.whl<br>numpy-2.5.3-cp314-cp314-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl | `0BSD`, `Apache-2.0`,<br>`Apache-2.0 OR LGPL-3.0-only`,<br>`BSD-2-Clause`,<br>`BSD-3-Clause`,<br>`BSD-3-Clause-Open-MPI`,<br>`CC0-1.0`,<br>`GPL-2.0-or-later`,<br>`GPL-3.0-or-later`,<br>`HPND`,<br>`LGPL-2.0-or-later`,<br>`MIT`, `NCSA`, `Zlib` | N.A |
 
 ----
+- **numpy==2.5.4**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| numpy-2.5.4-cp312-cp312-manylinux_2_34_ppc64le.whl<br>numpy-2.5.4-cp312-cp312-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl<br>numpy-2.5.4-cp313-cp313-manylinux_2_34_ppc64le.whl<br>numpy-2.5.4-cp313-cp313-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl<br>numpy-2.5.4-cp314-cp314-manylinux_2_34_ppc64le.whl<br>numpy-2.5.4-cp314-cp314-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl | `0BSD`, `Apache-2.0`,<br>`Apache-2.0 OR LGPL-3.0-only`,<br>`BSD-2-Clause`,<br>`BSD-3-Clause`,<br>`BSD-3-Clause-Open-MPI`,<br>`CC0-1.0`,<br>`GPL-2.0-or-later`,<br>`GPL-3.0-or-later`,<br>`HPND`,<br>`LGPL-2.0-or-later`,<br>`MIT`, `NCSA`, `Zlib` | N.A |
+
+----
 
 ### ollama-python-package
 - **ollama-python-package==0.12.10**
@@ -9183,6 +9318,13 @@
 | Wheel File | License | CVE IDs |
 |:-----------|:-------|:--------|
 | ollama_python_package-0.30.10+ppc64le1-py3-none-manylinux_2_34_ppc64le.whl | `JSON`, `MIT` | `GHSA-45gg-vh54-h5m9`, `GHSA-5cgq-3rg8-m6cv`, `GHSA-5cv4-jp36-h3mw`, `GHSA-78mq-xcr3-xm33`, `GHSA-89gr-r52h-f8rx`, `GHSA-9m57-25v3-79x9`, `GHSA-f5wc-c3c7-36mc`, `GHSA-jppx-rxg9-jmrx`, `GHSA-q4h4-gmj2-qvw2`, `GHSA-q675-qj96-32m9`, `GHSA-qpw4-5x99-6vjp`, `GHSA-rm3j-f69w-wqmq`, `GHSA-vgwf-h737-ff37`, `GHSA-w879-237q-wc7r`, `GHSA-x527-x647-q7gg`, `GO-2026-4865`, `GO-2026-4866`, `GO-2026-4869`, `GO-2026-4870`, `GO-2026-4918`, `GO-2026-4946`, `GO-2026-4947`, `GO-2026-4961`, `GO-2026-4971`, `GO-2026-4980`, `GO-2026-4982`, `GO-2026-5013`, `GO-2026-5018`, `GO-2026-5019`, `GO-2026-5020`, `GO-2026-5037`, `GO-2026-5039`, `GO-2026-5061`, `GO-2026-5856` |
+
+----
+- **ollama-python-package==0.40.11**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| ollama_python_package-0.40.11-py3-none-manylinux_2_34_ppc64le.whl<br>ollama_python_package-0.40.11-py3-none-manylinux_2_39_ppc64le.whl | `BSD-2-Clause`, `JSON`,<br>`MIT` | `GO-2026-6859` |
 
 ----
 
@@ -9835,7 +9977,7 @@
 
 | Wheel File | License | CVE IDs |
 |:-----------|:-------|:--------|
-| oracledb-2.5.1-cp310-cp310-manylinux_2_34_ppc64le.whl<br>oracledb-2.5.1-cp311-cp311-manylinux_2_34_ppc64le.whl<br>oracledb-2.5.1-cp312-cp312-manylinux_2_34_ppc64le.whl<br>oracledb-2.5.1-cp313-cp313-manylinux_2_34_ppc64le.whl<br>oracledb-2.5.1-cp39-cp39-manylinux_2_34_ppc64le.whl | `Apache-2.0`,<br>`Apache-2.0 OR BSD-3-Clause`,<br>`BSD-3-Clause`, `MIT`,<br>`Python-2.0`, `UPL-1.0`,<br>`UPL-1.0 OR Apache-2.0` | N.A |
+| oracledb-2.5.1-cp310-cp310-manylinux_2_34_ppc64le.whl<br>oracledb-2.5.1-cp311-cp311-manylinux_2_34_ppc64le.whl<br>oracledb-2.5.1-cp312-cp312-manylinux_2_34_ppc64le.whl<br>oracledb-2.5.1-cp313-cp313-manylinux_2_34_ppc64le.whl<br>oracledb-2.5.1-cp314-cp314-manylinux_2_34_ppc64le.whl<br>oracledb-2.5.1-cp39-cp39-manylinux_2_34_ppc64le.whl | `Apache-2.0`,<br>`Apache-2.0 OR BSD-3-Clause`,<br>`BSD-3-Clause`, `MIT`,<br>`Python-2.0`, `UPL-1.0`,<br>`UPL-1.0 OR Apache-2.0` | N.A |
 
 ----
 - **oracledb==2.5.1+ppc64le1**
@@ -9843,6 +9985,13 @@
 | Wheel File | License | CVE IDs |
 |:-----------|:-------|:--------|
 | oracledb-2.5.1+ppc64le1-cp310-cp310-manylinux_2_34_ppc64le.whl<br>oracledb-2.5.1+ppc64le1-cp311-cp311-manylinux_2_34_ppc64le.whl<br>oracledb-2.5.1+ppc64le1-cp312-cp312-manylinux_2_34_ppc64le.whl<br>oracledb-2.5.1+ppc64le1-cp313-cp313-manylinux_2_34_ppc64le.whl<br>oracledb-2.5.1+ppc64le1-cp39-cp39-manylinux_2_34_ppc64le.whl | `Apache-2.0`,<br>`Apache-2.0 OR BSD-3-Clause`,<br>`BSD-3-Clause`, `MIT`,<br>`Python-2.0`, `UPL-1.0`,<br>`UPL-1.0 OR Apache-2.0` | N.A |
+
+----
+- **oracledb==4.0.1**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| oracledb-4.0.1-cp311-cp311-manylinux_2_34_ppc64le.whl<br>oracledb-4.0.1-cp312-cp312-manylinux_2_34_ppc64le.whl<br>oracledb-4.0.1-cp313-cp313-manylinux_2_34_ppc64le.whl<br>oracledb-4.0.1-cp314-cp314-manylinux_2_34_ppc64le.whl | `Apache-2.0`,<br>`Apache-2.0 OR BSD-3-Clause`,<br>`BSD-2-Clause`,<br>`BSD-3-Clause`,<br>`GPL-2.0-only OR BSD-3-Clause`,<br>`MIT`, `MPL-1.0`,<br>`MPL-2.0`, `Python-2.0`,<br>`UPL-1.0`,<br>`UPL-1.0 OR Apache-2.0` | N.A |
 
 ----
 
@@ -10145,7 +10294,7 @@
 
 | Wheel File | License | CVE IDs |
 |:-----------|:-------|:--------|
-| pandas-2.3.3-cp310-cp310-manylinux_2_34_ppc64le.whl<br>pandas-2.3.3-cp311-cp311-manylinux_2_24_ppc64le.manylinux_2_28_ppc64le.whl<br>pandas-2.3.3-cp311-cp311-manylinux_2_34_ppc64le.whl<br>pandas-2.3.3-cp312-cp312-manylinux_2_24_ppc64le.manylinux_2_28_ppc64le.whl<br>pandas-2.3.3-cp312-cp312-manylinux_2_34_ppc64le.whl<br>pandas-2.3.3-cp313-cp313-manylinux_2_34_ppc64le.whl<br>pandas-2.3.3-cp39-cp39-manylinux_2_34_ppc64le.whl | `BSD-3-Clause`,<br>`BSD-3-Clause OR Apache-2.0`,<br>`CC-BY-SA-3.0`,<br>`CC-BY-SA-4.0`,<br>`MPL-2.0`, `Python-2.0` | N.A |
+| pandas-2.3.3-cp310-cp310-manylinux_2_34_ppc64le.whl<br>pandas-2.3.3-cp311-cp311-manylinux_2_24_ppc64le.manylinux_2_28_ppc64le.whl<br>pandas-2.3.3-cp311-cp311-manylinux_2_34_ppc64le.whl<br>pandas-2.3.3-cp312-cp312-manylinux_2_24_ppc64le.manylinux_2_28_ppc64le.whl<br>pandas-2.3.3-cp312-cp312-manylinux_2_34_ppc64le.whl<br>pandas-2.3.3-cp313-cp313-manylinux_2_34_ppc64le.whl<br>pandas-2.3.3-cp314-cp314-manylinux_2_34_ppc64le.whl<br>pandas-2.3.3-cp39-cp39-manylinux_2_34_ppc64le.whl | `BSD-3-Clause`,<br>`BSD-3-Clause OR Apache-2.0`,<br>`CC-BY-SA-3.0`,<br>`CC-BY-SA-4.0`,<br>`MPL-2.0`, `Python-2.0` | N.A |
 
 ----
 - **pandas==2.3.3+ppc64le1**
@@ -10173,7 +10322,7 @@
 
 | Wheel File | License | CVE IDs |
 |:-----------|:-------|:--------|
-| pandas-3.0.1-cp311-cp311-manylinux_2_34_ppc64le.whl<br>pandas-3.0.1-cp312-cp312-manylinux_2_34_ppc64le.whl<br>pandas-3.0.1-cp313-cp313-manylinux_2_34_ppc64le.whl<br>pandas-3.0.1-cp314-cp314-manylinux_2_34_ppc64le.whl | `BSD-3-Clause`,<br>`BSD-3-Clause OR Apache-2.0`,<br>`CC-BY-SA-3.0`,<br>`CC-BY-SA-4.0`,<br>`MPL-2.0`, `Python-2.0` | N.A |
+| pandas-3.0.1-cp311-cp311-manylinux_2_34_ppc64le.whl<br>pandas-3.0.1-cp312-cp312-manylinux_2_34_ppc64le.whl<br>pandas-3.0.1-cp312-cp312-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl<br>pandas-3.0.1-cp313-cp313-manylinux_2_34_ppc64le.whl<br>pandas-3.0.1-cp313-cp313-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl<br>pandas-3.0.1-cp314-cp314-manylinux_2_34_ppc64le.whl<br>pandas-3.0.1-cp314-cp314-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl | `BSD-3-Clause`,<br>`BSD-3-Clause OR Apache-2.0`,<br>`CC-BY-SA-3.0`,<br>`CC-BY-SA-4.0`,<br>`MPL-2.0`, `Python-2.0` | N.A |
 
 ----
 - **pandas==3.0.1+ppc64le1**
@@ -10216,6 +10365,13 @@
 | Wheel File | License | CVE IDs |
 |:-----------|:-------|:--------|
 | pandas-3.0.5-cp311-cp311-manylinux_2_34_ppc64le.whl<br>pandas-3.0.5-cp312-cp312-manylinux_2_34_ppc64le.whl<br>pandas-3.0.5-cp313-cp313-manylinux_2_34_ppc64le.whl<br>pandas-3.0.5-cp314-cp314-manylinux_2_34_ppc64le.whl | `BSD-3-Clause`,<br>`BSD-3-Clause OR Apache-2.0`,<br>`CC-BY-SA-3.0`,<br>`CC-BY-SA-4.0`,<br>`MPL-2.0`, `Python-2.0` | N.A |
+
+----
+- **pandas==3.1.0**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| pandas-3.1.0-cp311-cp311-manylinux_2_34_ppc64le.whl<br>pandas-3.1.0-cp312-cp312-manylinux_2_34_ppc64le.whl<br>pandas-3.1.0-cp312-cp312-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl<br>pandas-3.1.0-cp313-cp313-manylinux_2_34_ppc64le.whl<br>pandas-3.1.0-cp313-cp313-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl<br>pandas-3.1.0-cp314-cp314-manylinux_2_34_ppc64le.whl<br>pandas-3.1.0-cp314-cp314-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl | `0BSD`, `Apache-2.0`,<br>`BSD-2-Clause`,<br>`BSD-3-Clause`,<br>`BSD-3-Clause OR Apache-2.0`,<br>`BSL-1.0`,<br>`CC-BY-SA-3.0`,<br>`CC-BY-SA-4.0`,<br>`GPL-1.0-or-later`,<br>`MIT`, `MPL-2.0`,<br>`Python-2.0`, `TCL` | N.A |
 
 ----
 
@@ -10682,7 +10838,7 @@
 
 | Wheel File | License | CVE IDs |
 |:-----------|:-------|:--------|
-| pillow-13.0.0-cp311-cp311-manylinux_2_34_ppc64le.whl<br>pillow-13.0.0-cp312-cp312-manylinux_2_34_ppc64le.whl<br>pillow-13.0.0-cp313-cp313-manylinux_2_34_ppc64le.whl<br>pillow-13.0.0-cp314-cp314-manylinux_2_34_ppc64le.whl | `Apache-2.0`,<br>`BSD-3-Clause`,<br>`CC-BY-4.0`, `CC0-1.0`,<br>`FTL`,<br>`GPL-2.0-or-later`,<br>`GPL-2.0-or-later OR LGPL-2.0-or-later`,<br>`IJG`,<br>`LGPL-2.0-or-later`,<br>`MIT`, `MIT-CMU`,<br>`Python-2.0`, `Zlib` | N.A |
+| pillow-13.0.0-cp311-cp311-manylinux_2_34_ppc64le.whl<br>pillow-13.0.0-cp312-cp312-manylinux_2_34_ppc64le.whl<br>pillow-13.0.0-cp312-cp312-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl<br>pillow-13.0.0-cp313-cp313-manylinux_2_34_ppc64le.whl<br>pillow-13.0.0-cp313-cp313-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl<br>pillow-13.0.0-cp314-cp314-manylinux_2_34_ppc64le.whl<br>pillow-13.0.0-cp314-cp314-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl | `Apache-2.0`,<br>`BSD-3-Clause`,<br>`BSD-4-Clause`,<br>`CC-BY-4.0`, `CC0-1.0`,<br>`FTL`,<br>`GPL-2.0-or-later`,<br>`GPL-2.0-or-later OR LGPL-2.0-or-later`,<br>`IJG`,<br>`LGPL-2.0-or-later`,<br>`LGPL-2.1-or-later`,<br>`MIT`, `MIT-CMU`,<br>`MIT-Modern-Variant`,<br>`MIT-open-group`,<br>`MPL-2.0`, `Python-2.0`,<br>`X11`, `Zlib` | N.A |
 
 ----
 
@@ -11471,7 +11627,7 @@
 
 | Wheel File | License | CVE IDs |
 |:-----------|:-------|:--------|
-| pyarrow-24.0.0-cp310-cp310-manylinux_2_34_ppc64le.whl<br>pyarrow-24.0.0-cp311-cp311-manylinux_2_34_ppc64le.whl<br>pyarrow-24.0.0-cp312-cp312-manylinux_2_34_ppc64le.whl<br>pyarrow-24.0.0-cp313-cp313-manylinux_2_34_ppc64le.whl<br>pyarrow-24.0.0-cp314-cp314-manylinux_2_34_ppc64le.whl | `0BSD`, `Apache-2.0`,<br>`Apache-2.0 OR MIT`,<br>`Apache-2.0 WITH LLVM-exception`,<br>`BSD-2-Clause`,<br>`BSD-3-Clause`,<br>`BSD-3-Clause OR Apache-2.0`,<br>`BSL-1.0`, `CC-BY-3.0`,<br>`CC-BY-4.0`, `CC0-1.0`,<br>`GPL-2.0-or-later`,<br>`JSON`,<br>`LGPL-2.0-or-later`,<br>`libselinux-1.0`, `MIT`,<br>`MIT OR Apache-2.0`,<br>`MPL-2.0`, `NTP`,<br>`OpenSSL`, `Python-2.0`,<br>`WTFPL`, `Zlib`,<br>`ZPL-2.1` | N.A |
+| pyarrow-24.0.0-cp310-cp310-manylinux_2_34_ppc64le.whl<br>pyarrow-24.0.0-cp311-cp311-manylinux_2_34_ppc64le.whl<br>pyarrow-24.0.0-cp312-cp312-manylinux_2_34_ppc64le.whl<br>pyarrow-24.0.0-cp312-cp312-manylinux_2_39_ppc64le.whl<br>pyarrow-24.0.0-cp313-cp313-manylinux_2_34_ppc64le.whl<br>pyarrow-24.0.0-cp313-cp313-manylinux_2_39_ppc64le.whl<br>pyarrow-24.0.0-cp314-cp314-manylinux_2_34_ppc64le.whl<br>pyarrow-24.0.0-cp314-cp314-manylinux_2_39_ppc64le.whl | `0BSD`, `Apache-2.0`,<br>`Apache-2.0 OR MIT`,<br>`Apache-2.0 WITH LLVM-exception`,<br>`BSD-2-Clause`,<br>`BSD-3-Clause`,<br>`BSD-3-Clause OR Apache-2.0`,<br>`BSL-1.0`, `CC-BY-3.0`,<br>`CC-BY-4.0`, `CC0-1.0`,<br>`curl`,<br>`GPL-2.0-or-later`,<br>`GPL-3.0-or-later`,<br>`JSON`,<br>`LGPL-2.0-or-later`,<br>`LGPL-3.0-or-later`,<br>`libselinux-1.0`, `MIT`,<br>`MIT OR Apache-2.0`,<br>`MPL-2.0`, `NTP`,<br>`OpenSSL`, `Python-2.0`,<br>`WTFPL`, `Zlib`,<br>`ZPL-2.1` | N.A |
 
 ----
 - **pyarrow==26.0.1**
@@ -13067,7 +13223,7 @@
 
 | Wheel File | License | CVE IDs |
 |:-----------|:-------|:--------|
-| ruamel_yaml_clib-0.2.15-cp310-cp310-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl<br>ruamel_yaml_clib-0.2.15-cp311-cp311-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl<br>ruamel_yaml_clib-0.2.15-cp312-cp312-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl<br>ruamel_yaml_clib-0.2.15-cp313-cp313-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl<br>ruamel_yaml_clib-0.2.15-cp314-cp314-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl | `MIT` | N.A |
+| ruamel_yaml_clib-0.2.15-cp310-cp310-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl<br>ruamel_yaml_clib-0.2.15-cp311-cp311-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl<br>ruamel_yaml_clib-0.2.15-cp311-cp311-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl<br>ruamel_yaml_clib-0.2.15-cp312-cp312-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl<br>ruamel_yaml_clib-0.2.15-cp312-cp312-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl<br>ruamel_yaml_clib-0.2.15-cp313-cp313-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl<br>ruamel_yaml_clib-0.2.15-cp313-cp313-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl<br>ruamel_yaml_clib-0.2.15-cp314-cp314-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl<br>ruamel_yaml_clib-0.2.15-cp314-cp314-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl | `MIT` | N.A |
 
 ----
 - **ruamel-yaml-clib==0.2.15+ppc64le1**
@@ -13407,6 +13563,13 @@
 | Wheel File | License | CVE IDs |
 |:-----------|:-------|:--------|
 | scikit_learn-1.9.0-cp311-cp311-manylinux_2_34_ppc64le.whl<br>scikit_learn-1.9.0-cp312-cp312-manylinux_2_34_ppc64le.whl<br>scikit_learn-1.9.0-cp312-cp312-manylinux_2_38_ppc64le.whl<br>scikit_learn-1.9.0-cp313-cp313-manylinux_2_34_ppc64le.whl<br>scikit_learn-1.9.0-cp313-cp313-manylinux_2_38_ppc64le.whl<br>scikit_learn-1.9.0-cp314-cp314-manylinux_2_34_ppc64le.whl<br>scikit_learn-1.9.0-cp314-cp314-manylinux_2_38_ppc64le.whl | `Apache-2.0`,<br>`BSD-2-Clause`,<br>`BSD-3-Clause`,<br>`CC-BY-2.0`,<br>`GPL-2.0-or-later`,<br>`GPL-3.0-or-later`,<br>`HPND`,<br>`LGPL-2.0-or-later`,<br>`MIT`, `Python-2.0` | N.A |
+
+----
+- **scikit-learn==1.9.1**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| scikit_learn-1.9.1-cp311-cp311-manylinux_2_34_ppc64le.whl<br>scikit_learn-1.9.1-cp312-cp312-manylinux_2_34_ppc64le.whl<br>scikit_learn-1.9.1-cp313-cp313-manylinux_2_34_ppc64le.whl<br>scikit_learn-1.9.1-cp314-cp314-manylinux_2_34_ppc64le.whl | `Apache-2.0`,<br>`BSD-2-Clause`,<br>`BSD-3-Clause`,<br>`CC-BY-2.0`,<br>`GPL-2.0-or-later`,<br>`GPL-3.0-or-later`,<br>`LGPL-2.0-or-later`,<br>`MIT`, `Python-2.0` | N.A |
 
 ----
 
@@ -14151,6 +14314,13 @@
 | snowflake_connector_python-4.4.0+ppc64le1-cp310-cp310-manylinux_2_34_ppc64le.whl<br>snowflake_connector_python-4.4.0+ppc64le1-cp311-cp311-manylinux_2_34_ppc64le.whl<br>snowflake_connector_python-4.4.0+ppc64le1-cp312-cp312-manylinux_2_34_ppc64le.whl<br>snowflake_connector_python-4.4.0+ppc64le1-cp313-cp313-manylinux_2_34_ppc64le.whl<br>snowflake_connector_python-4.4.0+ppc64le1-cp314-cp314-manylinux_2_34_ppc64le.whl | `Apache-2.0`,<br>`BSD-3-Clause`, `MIT`,<br>`Python-2.0` | N.A |
 
 ----
+- **snowflake-connector-python==4.8.0**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| snowflake_connector_python-4.8.0-cp311-cp311-manylinux_2_34_ppc64le.whl<br>snowflake_connector_python-4.8.0-cp312-cp312-manylinux_2_34_ppc64le.whl<br>snowflake_connector_python-4.8.0-cp313-cp313-manylinux_2_34_ppc64le.whl<br>snowflake_connector_python-4.8.0-cp314-cp314-manylinux_2_34_ppc64le.whl | `Apache-2.0`,<br>`BSD-3-Clause`, `MIT`,<br>`Python-2.0` | N.A |
+
+----
 
 ### softlayer
 - **softlayer==6.2.3**
@@ -14576,6 +14746,15 @@
 
 ----
 
+### sudachipy
+- **sudachipy==0.7.0**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| sudachipy-0.7.0-cp310-abi3-manylinux_2_34_ppc64le.whl | `Apache-2.0`,<br>`Apache-2.0 OR MIT`,<br>`BSL-1.0`,<br>`LLVM-exception`,<br>`MIT OR Apache-2.0`,<br>`Unlicense` | N.A |
+
+----
+
 ### sympy
 - **sympy==1.11.1**
 
@@ -14974,6 +15153,13 @@
 ----
 
 ### thinc
+- **thinc==8.3.13**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| thinc-8.3.13-cp311-cp311-manylinux_2_34_ppc64le.whl<br>thinc-8.3.13-cp312-cp312-manylinux_2_34_ppc64le.whl<br>thinc-8.3.13-cp313-cp313-manylinux_2_34_ppc64le.whl<br>thinc-8.3.13-cp314-cp314-manylinux_2_34_ppc64le.whl | `MIT` | N.A |
+
+----
 - **thinc==8.3.6**
 
 | Wheel File | License | CVE IDs |
@@ -16127,6 +16313,13 @@
 | triton-3.6.0-cp312-cp312-manylinux_2_39_ppc64le.whl<br>triton-3.6.0-cp313-cp313-manylinux_2_39_ppc64le.whl<br>triton-3.6.0-cp314-cp314-manylinux_2_39_ppc64le.whl | `MIT`, `NCSA` | N.A |
 
 ----
+- **triton==3.7.1**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| triton-3.7.1-cp312-cp312-manylinux_2_39_ppc64le.whl<br>triton-3.7.1-cp313-cp313-manylinux_2_39_ppc64le.whl<br>triton-3.7.1-cp314-cp314-manylinux_2_39_ppc64le.whl | `MIT`, `NCSA` | N.A |
+
+----
 
 ### truststore
 - **truststore==0.10.0**
@@ -16257,6 +16450,13 @@
 | Wheel File | License | CVE IDs |
 |:-----------|:-------|:--------|
 | ujson-5.13.0+ppc64le1-cp310-cp310-manylinux_2_24_ppc64le.whl<br>ujson-5.13.0+ppc64le1-cp311-cp311-manylinux_2_24_ppc64le.whl<br>ujson-5.13.0+ppc64le1-cp312-cp312-manylinux_2_24_ppc64le.whl<br>ujson-5.13.0+ppc64le1-cp313-cp313-manylinux_2_24_ppc64le.whl<br>ujson-5.13.0+ppc64le1-cp314-cp314-manylinux_2_24_ppc64le.whl | `BSD-3-Clause`, `TCL` | N.A |
+
+----
+- **ujson==6.0.0**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| ujson-6.0.0-cp311-cp311-manylinux_2_24_ppc64le.manylinux_2_34_ppc64le.whl<br>ujson-6.0.0-cp312-cp312-manylinux_2_24_ppc64le.manylinux_2_34_ppc64le.whl<br>ujson-6.0.0-cp313-cp313-manylinux_2_24_ppc64le.manylinux_2_34_ppc64le.whl<br>ujson-6.0.0-cp314-cp314-manylinux_2_24_ppc64le.manylinux_2_34_ppc64le.whl | `BSD-3-Clause`, `TCL` | N.A |
 
 ----
 
@@ -16405,6 +16605,13 @@
 | Wheel File | License | CVE IDs |
 |:-----------|:-------|:--------|
 | uvloop-0.22.1+ppc64le2-cp310-cp310-manylinux_2_34_ppc64le.whl<br>uvloop-0.22.1+ppc64le2-cp311-cp311-manylinux_2_34_ppc64le.whl<br>uvloop-0.22.1+ppc64le2-cp312-cp312-manylinux_2_34_ppc64le.whl | `Apache-2.0`, `MIT`,<br>`MIT OR Apache-2.0` | N.A |
+
+----
+- **uvloop==0.23.0**
+
+| Wheel File | License | CVE IDs |
+|:-----------|:-------|:--------|
+| uvloop-0.23.0-cp311-cp311-manylinux_2_34_ppc64le.whl<br>uvloop-0.23.0-cp312-cp312-manylinux_2_34_ppc64le.whl<br>uvloop-0.23.0-cp313-cp313-manylinux_2_34_ppc64le.whl<br>uvloop-0.23.0-cp314-cp314-manylinux_2_34_ppc64le.whl | `Apache-2.0`, `MIT`,<br>`MIT OR Apache-2.0` | N.A |
 
 ----
 
