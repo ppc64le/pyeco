@@ -39,6 +39,7 @@ antlr4-python3-runtime==4.9.3
 antlr4-python3-runtime==4.9.3+ppc64le1
 apache-airflow==3.0.2
 apache-airflow==3.0.2+ppc64le1
+apache-airflow==3.3.2
 appdirs==1.4.4
 appdirs==1.4.4+ppc64le1
 async-timeout==5.0.1
@@ -96,6 +97,7 @@ azure-mgmt-trafficmanager==1.1.0
 azure-mgmt-trafficmanager==1.1.0+ppc64le1
 azure-mgmt-web==8.0.0
 azure-mgmt-web==8.0.0+ppc64le1
+azure-storage-common-cpp==12.14.0
 backports-functools-lru-cache==2.0.0
 backports-functools-lru-cache==2.0.0+ppc64le1
 black==22.12.0
@@ -186,6 +188,7 @@ dill==0.4.1+ppc64le1
 distributed==2025.5.1
 distributed==2025.5.1+ppc64le1
 distributed==2026.1.0
+distributed==2026.3.0
 distro==1.9.0
 distro==1.9.0+ppc64le1
 django==5.0.7
@@ -517,6 +520,7 @@ nbformat==5.10.4
 nbformat==5.10.4+ppc64le1
 networkx==3.6.1
 networkx==3.6.1+ppc64le1
+nodejs-wheel-binaries==24.22.1
 notebook==6.5.4
 notebook==6.5.4+ppc64le1
 notebook==6.5.7
@@ -536,6 +540,7 @@ ollama-python-package==0.23.1
 ollama-python-package==0.23.1+ppc64le1
 ollama-python-package==0.30.10
 ollama-python-package==0.30.10+ppc64le1
+ollama-python-package==0.40.11
 openapi-schema-validator==0.6.3
 openapi-schema-validator==0.6.3+ppc64le1
 openblas==0.3.29
