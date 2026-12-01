@@ -9,6 +9,7 @@ argon2-cffi-bindings==21.2.0
 argon2-cffi-bindings==21.2.0+ppc64le2
 argon2-cffi-bindings==25.1.0
 argon2-cffi-bindings==25.1.0+ppc64le1
+argon2-cffi-bindings==26.1.0
 array-record==0.5.0
 array-record==0.5.0+ppc64le2
 asyncpg==0.31.0
@@ -408,6 +409,8 @@ librt==0.8.1
 librt==0.8.1+ppc64le1
 librt==0.9.0
 librt==0.9.0+ppc64le1
+litellm==1.106.5
+litellm==1.106.6
 litellm==1.93.0
 llguidance==0.7.19
 llguidance==0.7.19+ppc64le1
@@ -971,6 +974,7 @@ statsmodels==0.14.5
 statsmodels==0.14.5+ppc64le1
 statsmodels==0.14.6
 statsmodels==0.14.6+ppc64le1
+sudachipy==0.7.0
 tbb==2021.8.0
 tbb==2021.8.0+ppc64le1
 tensorflow-io-gcs-filesystem==0.35.0
