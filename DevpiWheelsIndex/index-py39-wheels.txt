@@ -91,6 +91,7 @@ cryptography==42.0.5
 cryptography==42.0.5+ppc64le1
 cryptography==43.0.1
 cryptography==43.0.1+ppc64le1
+cryptography==43.0.1+ppc64le2
 cryptography==43.0.3
 cryptography==43.0.3+ppc64le1
 cryptography==44.0.0
@@ -262,6 +263,7 @@ hf-xet==1.5.0
 hf-xet==1.5.0+ppc64le1
 hf-xet==1.5.1
 hf-xet==1.5.1+ppc64le1
+hf-xet==1.6.0
 hnswlib==0.8.0
 hnswlib==0.8.0+ppc64le1
 httptools==0.6.4
@@ -320,6 +322,7 @@ llguidance==1.4.0
 llguidance==1.4.0+ppc64le1
 llguidance==1.7.5
 llguidance==1.7.5+ppc64le1
+llguidance==1.7.6
 llvmlite==0.42.0
 llvmlite==0.42.0+ppc64le1
 lxml==4.9.2
