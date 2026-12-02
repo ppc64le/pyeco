@@ -1,10 +1,10 @@
 # DevPi V10
 
-**Release Date:** Oct 22, 2026
+**Release Date:** Dec 3, 2026
 
 ## Overview
 
-This release includes updates to 30+ Python packages across multiple Python versions (3.10 to 3.14), focusing on AI/ML frameworks, data processing libraries, web frameworks, and infrastructure tools.
+This release includes updates to 30+ Python packages across multiple Python versions (3.11 to 3.14), focusing on AI/ML frameworks, data processing libraries, web frameworks, and infrastructure tools.
 
 This release provides most wheels without local version identifiers (suffixes) for uv compatibility.
 
@@ -16,13 +16,13 @@ This release provides most wheels without local version identifiers (suffixes) f
 |--------------------|-------------------|
 | Architecture       | ppc64le           |
 | Operating Systems  | RHEL, Ubuntu, SLES |
-| Processors         | Power9, Power10, Power11 |
-| Python Versions    | 3.10 – 3.13<br>3.14 (Preview - for a few packages) |
+| Processors         | Power10, Power11 |
+| Python Versions    | 3.11 – 3.13<br>3.14 (Preview - for a few packages) |
 
 
 ## 🚀 Major Updates
-- Added over 230 wheels including:
-    - 4 new packages (azure_core_cpp, pgvector, py_spy, scikit_network).
+- Added over 120 wheels including:
+    - 2 new packages (azure_storage_common_cpp, sudachipy).
 
 ## Package Licenses and CVE Details
 
@@ -173,13 +173,13 @@ All wheels provided in this repository are **manylinux-compliant** and bundle th
 - Packages install cleanly and run consistently across all supported Linux distributions (RHEL, Ubuntu, SLES).
 - The related tip, note, and troubleshooting guidance for `LD_LIBRARY_PATH` have been removed from the README accordingly.
 
-## 🚫 Deprecation Notice: Python 3.9 Support
-Support for Python 3.9 has been removed starting with this release.
-If you’re still using Python 3.9, please plan to upgrade to Python 3.10 or later to ensure compatibility with future updates.
+## 🚫 Deprecation Notice: Python 3.10 Support
+Support for Python 3.10 has been removed starting with this release.
+If you’re still using Python 3.10, please plan to upgrade to Python 3.11 or later to ensure compatibility with future updates.
 
 ⚠️ Important
 
-- Existing Python 3.9 wheels are still available temporarily.
+- Existing Python 3.10 wheels are still available temporarily.
 - They will be removed in a future release.
 
 ## 🔒 Feedback and Support
