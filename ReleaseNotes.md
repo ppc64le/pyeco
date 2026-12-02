@@ -31,7 +31,7 @@ Detailed package license information and CVE disclosures are available at
 
 ## Package Prerequisites
 - JDK is required for PyJNIus.
-- A Java runtime is required for javabridge 1.0.18 (Python 3.10, 3.11): `yum install -y java-11-openjdk-devel`.
+- A Java runtime is required for javabridge 1.0.18 (3.11): `yum install -y java-11-openjdk-devel`.
 - libatomic is required for PyArrow: `yum install -y libatomic`.
 - NumPy is required for zfpy 1.0.1 and must be installed explicitly.
 - ruamel.yaml is required for ruamel_yaml_clib.
@@ -48,17 +48,17 @@ Detailed package license information and CVE disclosures are available at
 |---------|---------|-----------------|-------------------------|
 | **torchvision** | 0.22.1 | 3.11, 3.13 | 2.6.0 |
 | **torchvision** | 0.24.0 | 3.11 | 2.9.0 |
-| **torchvision** | 0.24.1 | 3.10, 3.12 | 2.9.x |
+| **torchvision** | 0.24.1 | 3.12 | 2.9.x |
 | **torchvision** | 0.24.1 | 3.11, 3.12, 3.13, 3.14 | 2.9.x |
 | **torchvision** | 0.25.0 | 3.11, 3.14 | 2.9.0 |
 | **torchtext** | 0.15.2 | 3.12 | 2.8.0 |
-| **torchtext** | 0.16.2 | 3.10, 3.11 | 2.8.0 |
-| **torchtext** | 0.18.0 | 3.10, 3.11, 3.12, 3.13 | 2.8.0 |
+| **torchtext** | 0.16.2 | 3.11 | 2.8.0 |
+| **torchtext** | 0.18.0 | 3.11, 3.12, 3.13 | 2.8.0 |
 | **torchaudio** | 2.6.0 | 3.11, 3.12 | 2.6.0 |
-| **torchaudio** | 2.7.1 | 3.10, 3.11, 3.12, 3.13 | 2.7.1 |
+| **torchaudio** | 2.7.1 | 3.11, 3.12, 3.13 | 2.7.1 |
 | **torchaudio** | 2.8.0 | 3.12 | 2.8.0 |
-| **torchaudio** | 2.9.0 | 3.10, 3.11, 3.12, 3.13, 3.14 | 2.9.0 |
-| **torchaudio** | 2.9.1 | 3.10, 3.11, 3.12, 3.13, 3.14 | 2.9.1 |
+| **torchaudio** | 2.9.0 | 3.11, 3.12, 3.13, 3.14 | 2.9.0 |
+| **torchaudio** | 2.9.1 | 3.11, 3.12, 3.13, 3.14 | 2.9.1 |
 
 For complete version compatibility information between PyTorch and its domain libraries, see the [PyTorch - Domain libraries version compatibility matrix](https://github.com/pytorch/pytorch/wiki/PyTorch-Versions)
 
