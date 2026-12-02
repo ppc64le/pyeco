@@ -124,6 +124,12 @@ Compilation requires the following development tools:
 
 ## 🔧 Troubleshooting
 
+### Performance degradation when Numpy and PyTorch are installed together
+
+In environments where Numpy and PyTorch are installed together, performance degradation may happen due to multiple OpenBLAS runtimes being loaded within the same process. If this happens, setting OpenMP thread count may help improve performance:
+```
+export OMP_NUM_THREADS=4
+```
 ### milvus-lite 2.5.1
 The following issues have been identified on ppc64le. If you encounter these problems in your environment, use the workaround below. If milvus-lite works without issues, no action is needed.
 
