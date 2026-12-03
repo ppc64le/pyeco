@@ -1,10 +1,10 @@
 # DevPi V10
 
-**Release Date:** Oct 22, 2026
+**Release Date:** Dec 3, 2026
 
 ## Overview
 
-This release includes updates to 30+ Python packages across multiple Python versions (3.10 to 3.14), focusing on AI/ML frameworks, data processing libraries, web frameworks, and infrastructure tools.
+This release includes updates to 30+ Python packages across multiple Python versions (3.11 to 3.14), focusing on AI/ML frameworks, data processing libraries, web frameworks, and infrastructure tools.
 
 This release provides most wheels without local version identifiers (suffixes) for uv compatibility.
 
@@ -17,12 +17,12 @@ This release provides most wheels without local version identifiers (suffixes) f
 | Architecture       | ppc64le           |
 | Operating Systems  | RHEL, Ubuntu, SLES |
 | Processors         | Power9, Power10, Power11 |
-| Python Versions    | 3.10 – 3.13<br>3.14 (Preview - for a few packages) |
+| Python Versions    | 3.11 – 3.13<br>3.14 (Preview - for a few packages) |
 
 
 ## 🚀 Major Updates
-- Added over 230 wheels including:
-    - 4 new packages (azure_core_cpp, pgvector, py_spy, scikit_network).
+- Added over 120 wheels including:
+    - 2 new packages (azure_storage_common_cpp, sudachipy).
 
 ## Package Licenses and CVE Details
 
@@ -31,7 +31,7 @@ Detailed package license information and CVE disclosures are available at
 
 ## Package Prerequisites
 - JDK is required for PyJNIus.
-- A Java runtime is required for javabridge 1.0.18 (Python 3.10, 3.11): `yum install -y java-11-openjdk-devel`.
+- A Java runtime is required for javabridge 1.0.18 (3.11): `yum install -y java-11-openjdk-devel`.
 - libatomic is required for PyArrow: `yum install -y libatomic`.
 - NumPy is required for zfpy 1.0.1 and must be installed explicitly.
 - ruamel.yaml is required for ruamel_yaml_clib.
@@ -48,17 +48,17 @@ Detailed package license information and CVE disclosures are available at
 |---------|---------|-----------------|-------------------------|
 | **torchvision** | 0.22.1 | 3.11, 3.13 | 2.6.0 |
 | **torchvision** | 0.24.0 | 3.11 | 2.9.0 |
-| **torchvision** | 0.24.1 | 3.10, 3.12 | 2.9.x |
+| **torchvision** | 0.24.1 | 3.12 | 2.9.x |
 | **torchvision** | 0.24.1 | 3.11, 3.12, 3.13, 3.14 | 2.9.x |
 | **torchvision** | 0.25.0 | 3.11, 3.14 | 2.9.0 |
 | **torchtext** | 0.15.2 | 3.12 | 2.8.0 |
-| **torchtext** | 0.16.2 | 3.10, 3.11 | 2.8.0 |
-| **torchtext** | 0.18.0 | 3.10, 3.11, 3.12, 3.13 | 2.8.0 |
+| **torchtext** | 0.16.2 | 3.11 | 2.8.0 |
+| **torchtext** | 0.18.0 | 3.11, 3.12, 3.13 | 2.8.0 |
 | **torchaudio** | 2.6.0 | 3.11, 3.12 | 2.6.0 |
-| **torchaudio** | 2.7.1 | 3.10, 3.11, 3.12, 3.13 | 2.7.1 |
+| **torchaudio** | 2.7.1 | 3.11, 3.12, 3.13 | 2.7.1 |
 | **torchaudio** | 2.8.0 | 3.12 | 2.8.0 |
-| **torchaudio** | 2.9.0 | 3.10, 3.11, 3.12, 3.13, 3.14 | 2.9.0 |
-| **torchaudio** | 2.9.1 | 3.10, 3.11, 3.12, 3.13, 3.14 | 2.9.1 |
+| **torchaudio** | 2.9.0 | 3.11, 3.12, 3.13, 3.14 | 2.9.0 |
+| **torchaudio** | 2.9.1 | 3.11, 3.12, 3.13, 3.14 | 2.9.1 |
 
 For complete version compatibility information between PyTorch and its domain libraries, see the [PyTorch - Domain libraries version compatibility matrix](https://github.com/pytorch/pytorch/wiki/PyTorch-Versions)
 
@@ -124,6 +124,12 @@ Compilation requires the following development tools:
 
 ## 🔧 Troubleshooting
 
+### Performance degradation when Numpy and PyTorch are installed together
+
+In environments where Numpy and PyTorch are installed together, performance degradation may happen due to multiple OpenBLAS runtimes being loaded within the same process. If this happens, setting OpenMP thread count may help improve performance:
+```
+export OMP_NUM_THREADS=4
+```
 ### milvus-lite 2.5.1
 The following issues have been identified on ppc64le. If you encounter these problems in your environment, use the workaround below. If milvus-lite works without issues, no action is needed.
 
@@ -173,13 +179,13 @@ All wheels provided in this repository are **manylinux-compliant** and bundle th
 - Packages install cleanly and run consistently across all supported Linux distributions (RHEL, Ubuntu, SLES).
 - The related tip, note, and troubleshooting guidance for `LD_LIBRARY_PATH` have been removed from the README accordingly.
 
-## 🚫 Deprecation Notice: Python 3.9 Support
-Support for Python 3.9 has been removed starting with this release.
-If you’re still using Python 3.9, please plan to upgrade to Python 3.10 or later to ensure compatibility with future updates.
+## 🚫 Deprecation Notice: Python 3.10 Support
+Support for Python 3.10 has been removed starting with this release.
+If you’re still using Python 3.10, please plan to upgrade to Python 3.11 or later to ensure compatibility with future updates.
 
 ⚠️ Important
 
-- Existing Python 3.9 wheels are still available temporarily.
+- Existing Python 3.10 wheels are still available temporarily.
 - They will be removed in a future release.
 
 ## 🔒 Feedback and Support
