@@ -16,7 +16,7 @@ This release provides most wheels without local version identifiers (suffixes) f
 |--------------------|-------------------|
 | Architecture       | ppc64le           |
 | Operating Systems  | RHEL, Ubuntu, SLES |
-| Processors         | Power10, Power11 |
+| Processors         | Power9, Power10, Power11 |
 | Python Versions    | 3.11 – 3.13<br>3.14 (Preview - for a few packages) |
 
 
