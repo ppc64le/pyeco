@@ -1,8 +1,8 @@
 # DevPi Wheels Index
 
-Last updated: December 02, 2026
+Last updated: December 03, 2026
 
-Last CVE scanned: December 02, 2026
+Last CVE scanned: December 03, 2026
 
 ---
 
@@ -130,7 +130,7 @@ Last CVE scanned: December 02, 2026
 </summary>
 
 <table>
-<tr><td><a href="#apache-airflow-302"><code>3.0.2</code></a></td><td><a href="#apache-airflow-302ppc64le1"><code>3.0.2+ppc64le1</code></a></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><a href="#apache-airflow-302"><code>3.0.2</code></a></td><td><a href="#apache-airflow-302ppc64le1"><code>3.0.2+ppc64le1</code></a></td><td><a href="#apache-airflow-332"><code>3.3.2</code></a></td><td></td><td></td><td></td></tr>
 </table>
 
 </details>
@@ -140,7 +140,7 @@ Last CVE scanned: December 02, 2026
 
 <table>
 <tr><td><a href="#apache-tvm-ffi-019"><code>0.1.9</code></a></td><td><a href="#apache-tvm-ffi-019ppc64le1"><code>0.1.9+ppc64le1</code></a></td><td><a href="#apache-tvm-ffi-0110"><code>0.1.10</code></a></td><td><a href="#apache-tvm-ffi-0111"><code>0.1.11</code></a></td><td><a href="#apache-tvm-ffi-0111ppc64le1"><code>0.1.11+ppc64le1</code></a></td><td><a href="#apache-tvm-ffi-0112"><code>0.1.12</code></a></td></tr>
-<tr><td><a href="#apache-tvm-ffi-0113post3"><code>0.1.13.post3</code></a></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><a href="#apache-tvm-ffi-0113post3"><code>0.1.13.post3</code></a></td><td><a href="#apache-tvm-ffi-0115post2"><code>0.1.15.post2</code></a></td><td></td><td></td><td></td><td></td></tr>
 </table>
 
 </details>
@@ -158,7 +158,7 @@ Last CVE scanned: December 02, 2026
 </summary>
 
 <table>
-<tr><td><a href="#argon2-cffi-bindings-2120"><code>21.2.0</code></a></td><td><a href="#argon2-cffi-bindings-2120ppc64le2"><code>21.2.0+ppc64le2</code></a></td><td><a href="#argon2-cffi-bindings-2510"><code>25.1.0</code></a></td><td><a href="#argon2-cffi-bindings-2510ppc64le1"><code>25.1.0+ppc64le1</code></a></td><td></td><td></td></tr>
+<tr><td><a href="#argon2-cffi-bindings-2120"><code>21.2.0</code></a></td><td><a href="#argon2-cffi-bindings-2120ppc64le2"><code>21.2.0+ppc64le2</code></a></td><td><a href="#argon2-cffi-bindings-2510"><code>25.1.0</code></a></td><td><a href="#argon2-cffi-bindings-2510ppc64le1"><code>25.1.0+ppc64le1</code></a></td><td><a href="#argon2-cffi-bindings-2610"><code>26.1.0</code></a></td><td></td></tr>
 </table>
 
 </details>
@@ -186,7 +186,7 @@ Last CVE scanned: December 02, 2026
 </summary>
 
 <table>
-<tr><td><a href="#asyncpg-0310"><code>0.31.0</code></a></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><a href="#asyncpg-0310"><code>0.31.0</code></a></td><td><a href="#asyncpg-0320"><code>0.32.0</code></a></td><td></td><td></td><td></td><td></td></tr>
 </table>
 
 </details>
@@ -435,6 +435,15 @@ Last CVE scanned: December 02, 2026
 </table>
 
 </details>
+<details>
+<summary>📦 <b>azure-storage-common-cpp</b>
+</summary>
+
+<table>
+<tr><td><a href="#azure-storage-common-cpp-12140"><code>12.14.0</code></a></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
+
+</details>
 </details>
 <details>
 <summary>📁 <b>B</b>
@@ -482,7 +491,7 @@ Last CVE scanned: December 02, 2026
 </summary>
 
 <table>
-<tr><td><a href="#blis-130"><code>1.3.0</code></a></td><td><a href="#blis-130ppc64le1"><code>1.3.0+ppc64le1</code></a></td><td><a href="#blis-133"><code>1.3.3</code></a></td><td><a href="#blis-133ppc64le1"><code>1.3.3+ppc64le1</code></a></td><td></td><td></td></tr>
+<tr><td><a href="#blis-130"><code>1.3.0</code></a></td><td><a href="#blis-130ppc64le1"><code>1.3.0+ppc64le1</code></a></td><td><a href="#blis-133"><code>1.3.3</code></a></td><td><a href="#blis-133ppc64le1"><code>1.3.3+ppc64le1</code></a></td><td><a href="#blis-134"><code>1.3.4</code></a></td><td></td></tr>
 </table>
 
 </details>
@@ -712,7 +721,7 @@ Last CVE scanned: December 02, 2026
 </summary>
 
 <table>
-<tr><td><a href="#clickhouse-connect-0719"><code>0.7.19</code></a></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><a href="#clickhouse-connect-0719"><code>0.7.19</code></a></td><td><a href="#clickhouse-connect-160"><code>1.6.0</code></a></td><td><a href="#clickhouse-connect-1120"><code>1.12.0</code></a></td><td></td><td></td><td></td></tr>
 </table>
 
 </details>
@@ -846,7 +855,7 @@ Last CVE scanned: December 02, 2026
 </summary>
 
 <table>
-<tr><td><a href="#cymem-207"><code>2.0.7</code></a></td><td><a href="#cymem-207ppc64le1"><code>2.0.7+ppc64le1</code></a></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><a href="#cymem-207"><code>2.0.7</code></a></td><td><a href="#cymem-207ppc64le1"><code>2.0.7+ppc64le1</code></a></td><td><a href="#cymem-2013"><code>2.0.13</code></a></td><td><a href="#cymem-2016"><code>2.0.16</code></a></td><td></td><td></td></tr>
 </table>
 
 </details>
@@ -918,7 +927,7 @@ Last CVE scanned: December 02, 2026
 </summary>
 
 <table>
-<tr><td><a href="#distributed-202551"><code>2025.5.1</code></a></td><td><a href="#distributed-202551ppc64le1"><code>2025.5.1+ppc64le1</code></a></td><td><a href="#distributed-202610"><code>2026.1.0</code></a></td><td></td><td></td><td></td></tr>
+<tr><td><a href="#distributed-202551"><code>2025.5.1</code></a></td><td><a href="#distributed-202551ppc64le1"><code>2025.5.1+ppc64le1</code></a></td><td><a href="#distributed-202610"><code>2026.1.0</code></a></td><td><a href="#distributed-202630"><code>2026.3.0</code></a></td><td></td><td></td></tr>
 </table>
 
 </details>
@@ -1024,7 +1033,7 @@ Last CVE scanned: December 02, 2026
 </summary>
 
 <table>
-<tr><td><a href="#faiss-cpu-190post1"><code>1.9.0.post1</code></a></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><a href="#faiss-cpu-190post1"><code>1.9.0.post1</code></a></td><td><a href="#faiss-cpu-1132"><code>1.13.2</code></a></td><td></td><td></td><td></td><td></td></tr>
 </table>
 
 </details>
@@ -1278,7 +1287,7 @@ Last CVE scanned: December 02, 2026
 <tr><td><a href="#grpcio-1731"><code>1.73.1</code></a></td><td><a href="#grpcio-1731ppc64le1"><code>1.73.1+ppc64le1</code></a></td><td><a href="#grpcio-1740"><code>1.74.0</code></a></td><td><a href="#grpcio-1740ppc64le1"><code>1.74.0+ppc64le1</code></a></td><td><a href="#grpcio-1750"><code>1.75.0</code></a></td><td><a href="#grpcio-1750ppc64le1"><code>1.75.0+ppc64le1</code></a></td></tr>
 <tr><td><a href="#grpcio-1751"><code>1.75.1</code></a></td><td><a href="#grpcio-1751ppc64le1"><code>1.75.1+ppc64le1</code></a></td><td><a href="#grpcio-1760"><code>1.76.0</code></a></td><td><a href="#grpcio-1760ppc64le1"><code>1.76.0+ppc64le1</code></a></td><td><a href="#grpcio-1780"><code>1.78.0</code></a></td><td><a href="#grpcio-1780ppc64le1"><code>1.78.0+ppc64le1</code></a></td></tr>
 <tr><td><a href="#grpcio-1781"><code>1.78.1</code></a></td><td><a href="#grpcio-1781ppc64le1"><code>1.78.1+ppc64le1</code></a></td><td><a href="#grpcio-1800"><code>1.80.0</code></a></td><td><a href="#grpcio-1800ppc64le1"><code>1.80.0+ppc64le1</code></a></td><td><a href="#grpcio-1810"><code>1.81.0</code></a></td><td><a href="#grpcio-1811"><code>1.81.1</code></a></td></tr>
-<tr><td><a href="#grpcio-1820"><code>1.82.0</code></a></td><td><a href="#grpcio-1821"><code>1.82.1</code></a></td><td><a href="#grpcio-1830"><code>1.83.0</code></a></td><td><a href="#grpcio-1840"><code>1.84.0</code></a></td><td></td><td></td></tr>
+<tr><td><a href="#grpcio-1820"><code>1.82.0</code></a></td><td><a href="#grpcio-1821"><code>1.82.1</code></a></td><td><a href="#grpcio-1830"><code>1.83.0</code></a></td><td><a href="#grpcio-1840"><code>1.84.0</code></a></td><td><a href="#grpcio-1850"><code>1.85.0</code></a></td><td><a href="#grpcio-1851"><code>1.85.1</code></a></td></tr>
 </table>
 
 </details>
@@ -1839,7 +1848,7 @@ Last CVE scanned: December 02, 2026
 </summary>
 
 <table>
-<tr><td><a href="#litellm-1930"><code>1.93.0</code></a></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><a href="#litellm-1930"><code>1.93.0</code></a></td><td><a href="#litellm-11065"><code>1.106.5</code></a></td><td><a href="#litellm-11066"><code>1.106.6</code></a></td><td></td><td></td><td></td></tr>
 </table>
 
 </details>
@@ -1869,7 +1878,7 @@ Last CVE scanned: December 02, 2026
 <table>
 <tr><td><a href="#llvmlite-0400"><code>0.40.0</code></a></td><td><a href="#llvmlite-0400ppc64le1"><code>0.40.0+ppc64le1</code></a></td><td><a href="#llvmlite-0420"><code>0.42.0</code></a></td><td><a href="#llvmlite-0420ppc64le1"><code>0.42.0+ppc64le1</code></a></td><td><a href="#llvmlite-0440"><code>0.44.0</code></a></td><td><a href="#llvmlite-0440ppc64le1"><code>0.44.0+ppc64le1</code></a></td></tr>
 <tr><td><a href="#llvmlite-0440ppc64le2"><code>0.44.0+ppc64le2</code></a></td><td><a href="#llvmlite-0440rc1"><code>0.44.0rc1</code></a></td><td><a href="#llvmlite-0440rc1ppc64le1"><code>0.44.0rc1+ppc64le1</code></a></td><td><a href="#llvmlite-0451"><code>0.45.1</code></a></td><td><a href="#llvmlite-0451ppc64le1"><code>0.45.1+ppc64le1</code></a></td><td><a href="#llvmlite-0460"><code>0.46.0</code></a></td></tr>
-<tr><td><a href="#llvmlite-0460ppc64le1"><code>0.46.0+ppc64le1</code></a></td><td><a href="#llvmlite-0470"><code>0.47.0</code></a></td><td><a href="#llvmlite-0470ppc64le1"><code>0.47.0+ppc64le1</code></a></td><td><a href="#llvmlite-0490"><code>0.49.0</code></a></td><td></td><td></td></tr>
+<tr><td><a href="#llvmlite-0460ppc64le1"><code>0.46.0+ppc64le1</code></a></td><td><a href="#llvmlite-0470"><code>0.47.0</code></a></td><td><a href="#llvmlite-0470ppc64le1"><code>0.47.0+ppc64le1</code></a></td><td><a href="#llvmlite-0490"><code>0.49.0</code></a></td><td><a href="#llvmlite-0500"><code>0.50.0</code></a></td><td></td></tr>
 </table>
 
 </details>
@@ -2118,7 +2127,7 @@ Last CVE scanned: December 02, 2026
 </summary>
 
 <table>
-<tr><td><a href="#nodejs-wheel-binaries-22200"><code>22.20.0</code></a></td><td><a href="#nodejs-wheel-binaries-22200ppc64le1"><code>22.20.0+ppc64le1</code></a></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><a href="#nodejs-wheel-binaries-22200"><code>22.20.0</code></a></td><td><a href="#nodejs-wheel-binaries-22200ppc64le1"><code>22.20.0+ppc64le1</code></a></td><td><a href="#nodejs-wheel-binaries-24221"><code>24.22.1</code></a></td><td></td><td></td><td></td></tr>
 </table>
 
 </details>
@@ -2177,7 +2186,7 @@ Last CVE scanned: December 02, 2026
 <tr><td><a href="#numpy-233ppc64le1"><code>2.3.3+ppc64le1</code></a></td><td><a href="#numpy-234"><code>2.3.4</code></a></td><td><a href="#numpy-234ppc64le1"><code>2.3.4+ppc64le1</code></a></td><td><a href="#numpy-235"><code>2.3.5</code></a></td><td><a href="#numpy-235ppc64le1"><code>2.3.5+ppc64le1</code></a></td><td><a href="#numpy-235ppc64le2"><code>2.3.5+ppc64le2</code></a></td></tr>
 <tr><td><a href="#numpy-240"><code>2.4.0</code></a></td><td><a href="#numpy-240ppc64le1"><code>2.4.0+ppc64le1</code></a></td><td><a href="#numpy-241"><code>2.4.1</code></a></td><td><a href="#numpy-241ppc64le1"><code>2.4.1+ppc64le1</code></a></td><td><a href="#numpy-242"><code>2.4.2</code></a></td><td><a href="#numpy-242ppc64le1"><code>2.4.2+ppc64le1</code></a></td></tr>
 <tr><td><a href="#numpy-242ppc64le2"><code>2.4.2+ppc64le2</code></a></td><td><a href="#numpy-243"><code>2.4.3</code></a></td><td><a href="#numpy-243ppc64le2"><code>2.4.3+ppc64le2</code></a></td><td><a href="#numpy-244"><code>2.4.4</code></a></td><td><a href="#numpy-244ppc64le1"><code>2.4.4+ppc64le1</code></a></td><td><a href="#numpy-246"><code>2.4.6</code></a></td></tr>
-<tr><td><a href="#numpy-246ppc64le1"><code>2.4.6+ppc64le1</code></a></td><td><a href="#numpy-250"><code>2.5.0</code></a></td><td><a href="#numpy-251"><code>2.5.1</code></a></td><td><a href="#numpy-252"><code>2.5.2</code></a></td><td><a href="#numpy-253"><code>2.5.3</code></a></td><td></td></tr>
+<tr><td><a href="#numpy-246ppc64le1"><code>2.4.6+ppc64le1</code></a></td><td><a href="#numpy-250"><code>2.5.0</code></a></td><td><a href="#numpy-251"><code>2.5.1</code></a></td><td><a href="#numpy-252"><code>2.5.2</code></a></td><td><a href="#numpy-253"><code>2.5.3</code></a></td><td><a href="#numpy-254"><code>2.5.4</code></a></td></tr>
 </table>
 
 </details>
@@ -2193,6 +2202,7 @@ Last CVE scanned: December 02, 2026
 <table>
 <tr><td><a href="#ollama-python-package-01210"><code>0.12.10</code></a></td><td><a href="#ollama-python-package-01210ppc64le1"><code>0.12.10+ppc64le1</code></a></td><td><a href="#ollama-python-package-0131"><code>0.13.1</code></a></td><td><a href="#ollama-python-package-0131ppc64le1"><code>0.13.1+ppc64le1</code></a></td><td><a href="#ollama-python-package-0135"><code>0.13.5</code></a></td><td><a href="#ollama-python-package-0135ppc64le1"><code>0.13.5+ppc64le1</code></a></td></tr>
 <tr><td><a href="#ollama-python-package-0203"><code>0.20.3</code></a></td><td><a href="#ollama-python-package-0203ppc64le1"><code>0.20.3+ppc64le1</code></a></td><td><a href="#ollama-python-package-0231"><code>0.23.1</code></a></td><td><a href="#ollama-python-package-0231ppc64le1"><code>0.23.1+ppc64le1</code></a></td><td><a href="#ollama-python-package-03010"><code>0.30.10</code></a></td><td><a href="#ollama-python-package-03010ppc64le1"><code>0.30.10+ppc64le1</code></a></td></tr>
+<tr><td><a href="#ollama-python-package-04011"><code>0.40.11</code></a></td><td></td><td></td><td></td><td></td><td></td></tr>
 </table>
 
 </details>
@@ -2335,7 +2345,7 @@ Last CVE scanned: December 02, 2026
 </summary>
 
 <table>
-<tr><td><a href="#oracledb-251"><code>2.5.1</code></a></td><td><a href="#oracledb-251ppc64le1"><code>2.5.1+ppc64le1</code></a></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><a href="#oracledb-251"><code>2.5.1</code></a></td><td><a href="#oracledb-251ppc64le1"><code>2.5.1+ppc64le1</code></a></td><td><a href="#oracledb-401"><code>4.0.1</code></a></td><td></td><td></td><td></td></tr>
 </table>
 
 </details>
@@ -2417,7 +2427,7 @@ Last CVE scanned: December 02, 2026
 <tr><td><a href="#pandas-223"><code>2.2.3</code></a></td><td><a href="#pandas-223ppc64le1"><code>2.2.3+ppc64le1</code></a></td><td><a href="#pandas-230"><code>2.3.0</code></a></td><td><a href="#pandas-230ppc64le1"><code>2.3.0+ppc64le1</code></a></td><td><a href="#pandas-231"><code>2.3.1</code></a></td><td><a href="#pandas-231ppc64le1"><code>2.3.1+ppc64le1</code></a></td></tr>
 <tr><td><a href="#pandas-232"><code>2.3.2</code></a></td><td><a href="#pandas-232ppc64le1"><code>2.3.2+ppc64le1</code></a></td><td><a href="#pandas-233"><code>2.3.3</code></a></td><td><a href="#pandas-233ppc64le1"><code>2.3.3+ppc64le1</code></a></td><td><a href="#pandas-300"><code>3.0.0</code></a></td><td><a href="#pandas-300ppc64le1"><code>3.0.0+ppc64le1</code></a></td></tr>
 <tr><td><a href="#pandas-301"><code>3.0.1</code></a></td><td><a href="#pandas-301ppc64le1"><code>3.0.1+ppc64le1</code></a></td><td><a href="#pandas-302"><code>3.0.2</code></a></td><td><a href="#pandas-302ppc64le1"><code>3.0.2+ppc64le1</code></a></td><td><a href="#pandas-303"><code>3.0.3</code></a></td><td><a href="#pandas-303ppc64le1"><code>3.0.3+ppc64le1</code></a></td></tr>
-<tr><td><a href="#pandas-305"><code>3.0.5</code></a></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><a href="#pandas-305"><code>3.0.5</code></a></td><td><a href="#pandas-310"><code>3.1.0</code></a></td><td></td><td></td><td></td><td></td></tr>
 </table>
 
 </details>
@@ -3178,7 +3188,7 @@ Last CVE scanned: December 02, 2026
 <tr><td><a href="#scikit-learn-111"><code>1.1.1</code></a></td><td><a href="#scikit-learn-111ppc64le1"><code>1.1.1+ppc64le1</code></a></td><td><a href="#scikit-learn-130"><code>1.3.0</code></a></td><td><a href="#scikit-learn-130ppc64le1"><code>1.3.0+ppc64le1</code></a></td><td><a href="#scikit-learn-152"><code>1.5.2</code></a></td><td><a href="#scikit-learn-152ppc64le1"><code>1.5.2+ppc64le1</code></a></td></tr>
 <tr><td><a href="#scikit-learn-160"><code>1.6.0</code></a></td><td><a href="#scikit-learn-160ppc64le1"><code>1.6.0+ppc64le1</code></a></td><td><a href="#scikit-learn-161"><code>1.6.1</code></a></td><td><a href="#scikit-learn-161ppc64le1"><code>1.6.1+ppc64le1</code></a></td><td><a href="#scikit-learn-161ppc64le2"><code>1.6.1+ppc64le2</code></a></td><td><a href="#scikit-learn-170"><code>1.7.0</code></a></td></tr>
 <tr><td><a href="#scikit-learn-170ppc64le1"><code>1.7.0+ppc64le1</code></a></td><td><a href="#scikit-learn-171"><code>1.7.1</code></a></td><td><a href="#scikit-learn-171ppc64le1"><code>1.7.1+ppc64le1</code></a></td><td><a href="#scikit-learn-172"><code>1.7.2</code></a></td><td><a href="#scikit-learn-172ppc64le1"><code>1.7.2+ppc64le1</code></a></td><td><a href="#scikit-learn-180"><code>1.8.0</code></a></td></tr>
-<tr><td><a href="#scikit-learn-180ppc64le1"><code>1.8.0+ppc64le1</code></a></td><td><a href="#scikit-learn-190"><code>1.9.0</code></a></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><a href="#scikit-learn-180ppc64le1"><code>1.8.0+ppc64le1</code></a></td><td><a href="#scikit-learn-190"><code>1.9.0</code></a></td><td><a href="#scikit-learn-191"><code>1.9.1</code></a></td><td></td><td></td><td></td></tr>
 </table>
 
 </details>
@@ -3374,7 +3384,7 @@ Last CVE scanned: December 02, 2026
 </summary>
 
 <table>
-<tr><td><a href="#snowflake-connector-python-430"><code>4.3.0</code></a></td><td><a href="#snowflake-connector-python-430ppc64le1"><code>4.3.0+ppc64le1</code></a></td><td><a href="#snowflake-connector-python-440"><code>4.4.0</code></a></td><td><a href="#snowflake-connector-python-440ppc64le1"><code>4.4.0+ppc64le1</code></a></td><td></td><td></td></tr>
+<tr><td><a href="#snowflake-connector-python-430"><code>4.3.0</code></a></td><td><a href="#snowflake-connector-python-430ppc64le1"><code>4.3.0+ppc64le1</code></a></td><td><a href="#snowflake-connector-python-440"><code>4.4.0</code></a></td><td><a href="#snowflake-connector-python-440ppc64le1"><code>4.4.0+ppc64le1</code></a></td><td><a href="#snowflake-connector-python-480"><code>4.8.0</code></a></td><td></td></tr>
 </table>
 
 </details>
@@ -3525,6 +3535,15 @@ Last CVE scanned: December 02, 2026
 
 </details>
 <details>
+<summary>📦 <b>sudachipy</b>
+</summary>
+
+<table>
+<tr><td><a href="#sudachipy-070"><code>0.7.0</code></a></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
+
+</details>
+<details>
 <summary>📦 <b>sympy</b>
 </summary>
 
@@ -3652,7 +3671,7 @@ Last CVE scanned: December 02, 2026
 </summary>
 
 <table>
-<tr><td><a href="#thinc-836"><code>8.3.6</code></a></td><td><a href="#thinc-836ppc64le1"><code>8.3.6+ppc64le1</code></a></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><a href="#thinc-836"><code>8.3.6</code></a></td><td><a href="#thinc-836ppc64le1"><code>8.3.6+ppc64le1</code></a></td><td><a href="#thinc-8313"><code>8.3.13</code></a></td><td></td><td></td><td></td></tr>
 </table>
 
 </details>
@@ -3848,7 +3867,7 @@ Last CVE scanned: December 02, 2026
 </summary>
 
 <table>
-<tr><td><a href="#triton-360"><code>3.6.0</code></a></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><a href="#triton-360"><code>3.6.0</code></a></td><td><a href="#triton-371"><code>3.7.1</code></a></td><td></td><td></td><td></td><td></td></tr>
 </table>
 
 </details>
@@ -3881,7 +3900,7 @@ Last CVE scanned: December 02, 2026
 
 <table>
 <tr><td><a href="#ujson-5100"><code>5.10.0</code></a></td><td><a href="#ujson-5100ppc64le1"><code>5.10.0+ppc64le1</code></a></td><td><a href="#ujson-5110"><code>5.11.0</code></a></td><td><a href="#ujson-5110ppc64le1"><code>5.11.0+ppc64le1</code></a></td><td><a href="#ujson-5120"><code>5.12.0</code></a></td><td><a href="#ujson-5120ppc64le1"><code>5.12.0+ppc64le1</code></a></td></tr>
-<tr><td><a href="#ujson-5121"><code>5.12.1</code></a></td><td><a href="#ujson-5121ppc64le1"><code>5.12.1+ppc64le1</code></a></td><td><a href="#ujson-5130"><code>5.13.0</code></a></td><td><a href="#ujson-5130ppc64le1"><code>5.13.0+ppc64le1</code></a></td><td></td><td></td></tr>
+<tr><td><a href="#ujson-5121"><code>5.12.1</code></a></td><td><a href="#ujson-5121ppc64le1"><code>5.12.1+ppc64le1</code></a></td><td><a href="#ujson-5130"><code>5.13.0</code></a></td><td><a href="#ujson-5130ppc64le1"><code>5.13.0+ppc64le1</code></a></td><td><a href="#ujson-600"><code>6.0.0</code></a></td><td></td></tr>
 </table>
 
 </details>
@@ -3918,7 +3937,7 @@ Last CVE scanned: December 02, 2026
 </summary>
 
 <table>
-<tr><td><a href="#uvloop-0210"><code>0.21.0</code></a></td><td><a href="#uvloop-0210ppc64le1"><code>0.21.0+ppc64le1</code></a></td><td><a href="#uvloop-0221"><code>0.22.1</code></a></td><td><a href="#uvloop-0221ppc64le1"><code>0.22.1+ppc64le1</code></a></td><td><a href="#uvloop-0221ppc64le2"><code>0.22.1+ppc64le2</code></a></td><td></td></tr>
+<tr><td><a href="#uvloop-0210"><code>0.21.0</code></a></td><td><a href="#uvloop-0210ppc64le1"><code>0.21.0+ppc64le1</code></a></td><td><a href="#uvloop-0221"><code>0.22.1</code></a></td><td><a href="#uvloop-0221ppc64le1"><code>0.22.1+ppc64le1</code></a></td><td><a href="#uvloop-0221ppc64le2"><code>0.22.1+ppc64le2</code></a></td><td><a href="#uvloop-0230"><code>0.23.0</code></a></td></tr>
 </table>
 
 </details>
@@ -5239,6 +5258,20 @@ Last CVE scanned: December 02, 2026
 > </details>
 
 ---
+<a id="apache-airflow-332">
+</a>
+
+> ### 3.3.2
+>
+> ```text
+> apache_airflow-3.3.2-py3-none-any.whl
+> ```
+>
+> **License:** `Apache-2.0`, `OFL-1.1`
+>
+> **CVE:** `✅ None found`
+
+---
 
 ## apache-tvm-ffi
 
@@ -5352,6 +5385,23 @@ Last CVE scanned: December 02, 2026
 > **CVE:** `✅ None found`
 
 ---
+<a id="apache-tvm-ffi-0115post2">
+</a>
+
+> ### 0.1.15.post2
+>
+> ```text
+> apache_tvm_ffi-0.1.15.post2-cp311-cp311-manylinux_2_34_ppc64le.whl
+> apache_tvm_ffi-0.1.15.post2-cp312-cp312-manylinux_2_34_ppc64le.whl
+> apache_tvm_ffi-0.1.15.post2-cp313-cp313-manylinux_2_34_ppc64le.whl
+> apache_tvm_ffi-0.1.15.post2-cp314-cp314-manylinux_2_34_ppc64le.whl
+> ```
+>
+> **License:** `Apache-2.0`, `BSD-3-Clause`, `FSFUL`, `FSFULLR`, `FSFULLRWD`, `GPL-2.0-or-later WITH Autoconf-exception-generic`, `GPL-2.0-or-later WITH Libtool-exception`, `GPL-3.0-or-later`, `GPL-3.0-or-later WITH Autoconf-exception-generic-3.0`, `X11`
+>
+> **CVE:** `✅ None found`
+
+---
 
 ## appdirs
 
@@ -5453,6 +5503,21 @@ Last CVE scanned: December 02, 2026
 > argon2_cffi_bindings-25.1.0+ppc64le1-cp313-abi3-manylinux_2_34_ppc64le.whl
 > argon2_cffi_bindings-25.1.0+ppc64le1-cp314-abi3-manylinux_2_34_ppc64le.whl
 > argon2_cffi_bindings-25.1.0+ppc64le1-cp39-abi3-manylinux_2_34_ppc64le.whl
+> ```
+>
+> **License:** `CC0-1.0`, `MIT`
+>
+> **CVE:** `✅ None found`
+
+---
+<a id="argon2-cffi-bindings-2610">
+</a>
+
+> ### 26.1.0
+>
+> ```text
+> argon2_cffi_bindings-26.1.0-cp310-abi3-manylinux_2_34_ppc64le.manylinux_2_39_ppc64le.whl
+> argon2_cffi_bindings-26.1.0-cp310-abi3-manylinux_2_34_ppc64le.whl
 > ```
 >
 > **License:** `CC0-1.0`, `MIT`
@@ -5670,6 +5735,23 @@ Last CVE scanned: December 02, 2026
 > asyncpg-0.31.0-cp313-cp313-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl
 > asyncpg-0.31.0-cp314-cp314-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl
 > asyncpg-0.31.0-cp314-cp314-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl
+> ```
+>
+> **License:** `Apache-2.0`, `PSF-2.0`
+>
+> **CVE:** `✅ None found`
+
+---
+<a id="asyncpg-0320">
+</a>
+
+> ### 0.32.0
+>
+> ```text
+> asyncpg-0.32.0-cp311-cp311-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl
+> asyncpg-0.32.0-cp312-cp312-manylinux_2_34_ppc64le.whl
+> asyncpg-0.32.0-cp313-cp313-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl
+> asyncpg-0.32.0-cp314-cp314-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl
 > ```
 >
 > **License:** `Apache-2.0`, `PSF-2.0`
@@ -6920,6 +7002,23 @@ Last CVE scanned: December 02, 2026
 
 ---
 
+## azure-storage-common-cpp
+
+<a id="azure-storage-common-cpp-12140">
+</a>
+
+> ### 12.14.0
+>
+> ```text
+> azure_storage_common_cpp-12.14.0-py3-none-manylinux_2_39_ppc64le.whl
+> ```
+>
+> **License:** `0BSD`, `Apache-2.0`, `BSD-2-Clause`, `BSD-2-Clause-Views`, `BSD-3-Clause`, `BSD-3-Clause OR GPL-2.0-only`, `BSD-4-Clause`, `CC0-1.0`, `curl`, `FSFAP`, `FSFUL`, `FSFULLR`, `GPL-2.0-or-later`, `GPL-3.0-or-later`, `HPND`, `LGPL-2.0-or-later`, `LGPL-2.1-or-later`, `LGPL-3.0-or-later`, `libselinux-1.0`, `MIT`, `MIT-CMU`, `OLDAP-2.8`
+>
+> **CVE:** `✅ None found`
+
+---
+
 ## backports-functools-lru-cache
 
 <a id="backports-functools-lru-cache-200">
@@ -7282,6 +7381,23 @@ Last CVE scanned: December 02, 2026
 > blis-1.3.3+ppc64le1-cp313-cp313-manylinux_2_34_ppc64le.whl
 > blis-1.3.3+ppc64le1-cp314-cp314-manylinux_2_34_ppc64le.whl
 > blis-1.3.3+ppc64le1-cp39-cp39-manylinux_2_34_ppc64le.whl
+> ```
+>
+> **License:** `BSD-3-Clause`
+>
+> **CVE:** `✅ None found`
+
+---
+<a id="blis-134">
+</a>
+
+> ### 1.3.4
+>
+> ```text
+> blis-1.3.4-cp311-cp311-manylinux_2_34_ppc64le.whl
+> blis-1.3.4-cp312-cp312-manylinux_2_34_ppc64le.whl
+> blis-1.3.4-cp313-cp313-manylinux_2_34_ppc64le.whl
+> blis-1.3.4-cp314-cp314-manylinux_2_34_ppc64le.whl
 > ```
 >
 > **License:** `BSD-3-Clause`
@@ -9520,6 +9636,40 @@ Last CVE scanned: December 02, 2026
 > clickhouse_connect-0.7.19-cp312-cp312-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl
 > clickhouse_connect-0.7.19-cp313-cp313-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl
 > clickhouse_connect-0.7.19-cp314-cp314-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl
+> ```
+>
+> **License:** `Apache-2.0`
+>
+> **CVE:** `✅ None found`
+
+---
+<a id="clickhouse-connect-160">
+</a>
+
+> ### 1.6.0
+>
+> ```text
+> clickhouse_connect-1.6.0-cp311-cp311-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl
+> clickhouse_connect-1.6.0-cp312-cp312-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl
+> clickhouse_connect-1.6.0-cp313-cp313-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl
+> clickhouse_connect-1.6.0-cp314-cp314-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl
+> ```
+>
+> **License:** `Apache-2.0`
+>
+> **CVE:** `✅ None found`
+
+---
+<a id="clickhouse-connect-1120">
+</a>
+
+> ### 1.12.0
+>
+> ```text
+> clickhouse_connect-1.12.0-cp311-cp311-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl
+> clickhouse_connect-1.12.0-cp312-cp312-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl
+> clickhouse_connect-1.12.0-cp313-cp313-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl
+> clickhouse_connect-1.12.0-cp314-cp314-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl
 > ```
 >
 > **License:** `Apache-2.0`
@@ -11823,8 +11973,11 @@ Last CVE scanned: December 02, 2026
 > ### 8.3.0
 >
 > ```text
+> cx_Oracle-8.3.0-cp311-cp311-manylinux_2_34_ppc64le.whl
+> cx_Oracle-8.3.0-cp312-cp312-manylinux_2_34_ppc64le.whl
 > cx_Oracle-8.3.0-cp312-cp312-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl
 > cx_Oracle-8.3.0-cp313-cp313-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl
+> cx_Oracle-8.3.0-cp314-cp314-manylinux_2_34_ppc64le.whl
 > cx_Oracle-8.3.0-cp314-cp314-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl
 > ```
 >
@@ -11922,6 +12075,40 @@ Last CVE scanned: December 02, 2026
 > cymem-2.0.7+ppc64le1-cp313-cp313-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl
 > cymem-2.0.7+ppc64le1-cp314-cp314-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl
 > cymem-2.0.7+ppc64le1-cp39-cp39-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl
+> ```
+>
+> **License:** `MIT`
+>
+> **CVE:** `✅ None found`
+
+---
+<a id="cymem-2013">
+</a>
+
+> ### 2.0.13
+>
+> ```text
+> cymem-2.0.13-cp311-cp311-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl
+> cymem-2.0.13-cp312-cp312-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl
+> cymem-2.0.13-cp313-cp313-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl
+> cymem-2.0.13-cp314-cp314-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl
+> ```
+>
+> **License:** `MIT`
+>
+> **CVE:** `✅ None found`
+
+---
+<a id="cymem-2016">
+</a>
+
+> ### 2.0.16
+>
+> ```text
+> cymem-2.0.16-cp311-cp311-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl
+> cymem-2.0.16-cp312-cp312-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl
+> cymem-2.0.16-cp313-cp313-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl
+> cymem-2.0.16-cp314-cp314-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl
 > ```
 >
 > **License:** `MIT`
@@ -12668,6 +12855,20 @@ Last CVE scanned: December 02, 2026
 >
 > ```text
 > distributed-2026.1.0-py3-none-any.whl
+> ```
+>
+> **License:** `BSD-3-Clause`, `MIT`, `Python-2.0`
+>
+> **CVE:** `✅ None found`
+
+---
+<a id="distributed-202630">
+</a>
+
+> ### 2026.3.0
+>
+> ```text
+> distributed-2026.3.0-py3-none-any.whl
 > ```
 >
 > **License:** `BSD-3-Clause`, `MIT`, `Python-2.0`
@@ -14173,6 +14374,22 @@ Last CVE scanned: December 02, 2026
 > faiss_cpu-1.9.0.post1-cp312-abi3-manylinux_2_39_ppc64le.whl
 > faiss_cpu-1.9.0.post1-cp313-abi3-manylinux_2_39_ppc64le.whl
 > faiss_cpu-1.9.0.post1-cp314-abi3-manylinux_2_39_ppc64le.whl
+> ```
+>
+> **License:** `BSD-3-Clause`, `HPND`, `MIT`
+>
+> **CVE:** `✅ None found`
+
+---
+<a id="faiss-cpu-1132">
+</a>
+
+> ### 1.13.2
+>
+> ```text
+> faiss_cpu-1.13.2-cp312-abi3-manylinux_2_39_ppc64le.whl
+> faiss_cpu-1.13.2-cp313-abi3-manylinux_2_39_ppc64le.whl
+> faiss_cpu-1.13.2-cp314-abi3-manylinux_2_39_ppc64le.whl
 > ```
 >
 > **License:** `BSD-3-Clause`, `HPND`, `MIT`
@@ -17375,6 +17592,46 @@ Last CVE scanned: December 02, 2026
 > grpcio-1.84.0-cp313-cp313-manylinux_2_39_ppc64le.whl
 > grpcio-1.84.0-cp314-cp314-manylinux_2_34_ppc64le.whl
 > grpcio-1.84.0-cp314-cp314-manylinux_2_39_ppc64le.whl
+> ```
+>
+> **License:** `Apache-2.0`, `BSD-3-Clause`, `MPL-2.0`
+>
+> **CVE:** `✅ None found`
+
+---
+<a id="grpcio-1850">
+</a>
+
+> ### 1.85.0
+>
+> ```text
+> grpcio-1.85.0-cp311-cp311-manylinux_2_34_ppc64le.whl
+> grpcio-1.85.0-cp312-cp312-manylinux_2_34_ppc64le.whl
+> grpcio-1.85.0-cp312-cp312-manylinux_2_39_ppc64le.whl
+> grpcio-1.85.0-cp313-cp313-manylinux_2_34_ppc64le.whl
+> grpcio-1.85.0-cp313-cp313-manylinux_2_39_ppc64le.whl
+> grpcio-1.85.0-cp314-cp314-manylinux_2_34_ppc64le.whl
+> grpcio-1.85.0-cp314-cp314-manylinux_2_39_ppc64le.whl
+> ```
+>
+> **License:** `Apache-2.0`, `BSD-3-Clause`, `MPL-2.0`
+>
+> **CVE:** `✅ None found`
+
+---
+<a id="grpcio-1851">
+</a>
+
+> ### 1.85.1
+>
+> ```text
+> grpcio-1.85.1-cp311-cp311-manylinux_2_34_ppc64le.whl
+> grpcio-1.85.1-cp312-cp312-manylinux_2_34_ppc64le.whl
+> grpcio-1.85.1-cp312-cp312-manylinux_2_39_ppc64le.whl
+> grpcio-1.85.1-cp313-cp313-manylinux_2_34_ppc64le.whl
+> grpcio-1.85.1-cp313-cp313-manylinux_2_39_ppc64le.whl
+> grpcio-1.85.1-cp314-cp314-manylinux_2_34_ppc64le.whl
+> grpcio-1.85.1-cp314-cp314-manylinux_2_39_ppc64le.whl
 > ```
 >
 > **License:** `Apache-2.0`, `BSD-3-Clause`, `MPL-2.0`
@@ -22729,6 +22986,34 @@ Last CVE scanned: December 02, 2026
 > </details>
 
 ---
+<a id="litellm-11065">
+</a>
+
+> ### 1.106.5
+>
+> ```text
+> litellm-1.106.5-cp310-abi3-manylinux_2_34_ppc64le.whl
+> ```
+>
+> **License:** `0BSD`, `Apache-2.0`, `Apache-2.0 OR MIT`, `Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT`, `BSD-2-Clause`, `BSD-3-Clause`, `BSL-1.0`, `CC0-1.0`, `LGPL-2.1-or-later`, `LLVM-exception`, `MIT`, `MIT OR Apache-2.0`, `Unlicense`
+>
+> **CVE:** `✅ None found`
+
+---
+<a id="litellm-11066">
+</a>
+
+> ### 1.106.6
+>
+> ```text
+> litellm-1.106.6-cp310-abi3-manylinux_2_34_ppc64le.whl
+> ```
+>
+> **License:** `0BSD`, `Apache-2.0`, `Apache-2.0 OR MIT`, `Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT`, `BSD-2-Clause`, `BSD-3-Clause`, `BSL-1.0`, `CC0-1.0`, `LGPL-2.1-or-later`, `LLVM-exception`, `MIT`, `MIT OR Apache-2.0`, `Unlicense`
+>
+> **CVE:** `✅ None found`
+
+---
 
 ## llama-cpp-python-package
 
@@ -23146,11 +23431,14 @@ Last CVE scanned: December 02, 2026
 > llvmlite-0.47.0-cp310-cp310-manylinux_2_34_ppc64le.whl
 > llvmlite-0.47.0-cp311-cp311-manylinux_2_34_ppc64le.whl
 > llvmlite-0.47.0-cp312-cp312-manylinux_2_34_ppc64le.whl
+> llvmlite-0.47.0-cp312-cp312-manylinux_2_39_ppc64le.whl
 > llvmlite-0.47.0-cp313-cp313-manylinux_2_34_ppc64le.whl
+> llvmlite-0.47.0-cp313-cp313-manylinux_2_39_ppc64le.whl
 > llvmlite-0.47.0-cp314-cp314-manylinux_2_34_ppc64le.whl
+> llvmlite-0.47.0-cp314-cp314-manylinux_2_39_ppc64le.whl
 > ```
 >
-> **License:** `Apache-2.0 WITH LLVM-exception`, `BSD-2-Clause`
+> **License:** `Apache-2.0`, `Apache-2.0 WITH LLVM-exception`, `BSD-2-Clause`, `LLVM-exception`
 >
 > **CVE:** `✅ None found`
 
@@ -23182,11 +23470,30 @@ Last CVE scanned: December 02, 2026
 > llvmlite-0.49.0-cp310-cp310-manylinux_2_34_ppc64le.whl
 > llvmlite-0.49.0-cp311-cp311-manylinux_2_34_ppc64le.whl
 > llvmlite-0.49.0-cp312-cp312-manylinux_2_34_ppc64le.whl
+> llvmlite-0.49.0-cp312-cp312-manylinux_2_39_ppc64le.whl
 > llvmlite-0.49.0-cp313-cp313-manylinux_2_34_ppc64le.whl
+> llvmlite-0.49.0-cp313-cp313-manylinux_2_39_ppc64le.whl
 > llvmlite-0.49.0-cp314-cp314-manylinux_2_34_ppc64le.whl
+> llvmlite-0.49.0-cp314-cp314-manylinux_2_39_ppc64le.whl
 > ```
 >
-> **License:** `Apache-2.0 WITH LLVM-exception`, `BSD-2-Clause`
+> **License:** `Apache-2.0`, `Apache-2.0 WITH LLVM-exception`, `BSD-2-Clause`, `LLVM-exception`
+>
+> **CVE:** `✅ None found`
+
+---
+<a id="llvmlite-0500">
+</a>
+
+> ### 0.50.0
+>
+> ```text
+> llvmlite-0.50.0-cp312-cp312-manylinux_2_39_ppc64le.whl
+> llvmlite-0.50.0-cp313-cp313-manylinux_2_39_ppc64le.whl
+> llvmlite-0.50.0-cp314-cp314-manylinux_2_39_ppc64le.whl
+> ```
+>
+> **License:** `Apache-2.0`, `Apache-2.0 WITH LLVM-exception`, `BSD-2-Clause`, `LLVM-exception`
 >
 > **CVE:** `✅ None found`
 
@@ -26176,6 +26483,45 @@ Last CVE scanned: December 02, 2026
 > </details>
 
 ---
+<a id="nodejs-wheel-binaries-24221">
+</a>
+
+> ### 24.22.1
+>
+> ```text
+> nodejs_wheel_binaries-24.22.1-py2.py3-none-manylinux_2_34_ppc64le.whl
+> ```
+>
+> **License:** `Apache-2.0`, `Apache-2.0 OR EPL-1.0`, `Artistic-2.0`, `BlueOak-1.0.0`, `BSD-2-Clause`, `BSD-2-Clause OR Apache-2.0`, `BSD-3-Clause`, `BSD-3-Clause OR Apache-2.0`, `BSD-Source-Code`, `CC-BY-3.0`, `CC0-1.0`, `GPL-2.0-only WITH Classpath-exception-2.0 OR CDDL-1.1`, `GPL-3.0-only`, `ISC`, `ISC OR MIT`, `JSON`, `MIT`, `MIT OR Apache-2.0`, `OpenSSL`, `Swift-exception`, `u-boot-exception-2.0`, `WxWindows-exception-3.1`, `Zlib`
+>
+> **CVE:** `🟠 H7 · 🟡 M6 · 🔵 L2`
+>
+> <details>
+> <summary>
+> <b>View 15 CVE IDs</b>
+> </summary>
+>
+> | Severity | CVE ID | Fixed in | Link |
+> |:--|:--|:-:|:-:|
+> | 🟠 High | `CVE-2026-123863` | 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123863) |
+> | 🟠 High | `CVE-2026-123864` | 22.23.5, 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123864) |
+> | 🟠 High | `CVE-2026-123865` | 22.23.5, 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123865) |
+> | 🟠 High | `CVE-2026-123866` | 22.23.5, 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123866) |
+> | 🟠 High | `CVE-2026-123872` | 22.23.5, 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123872) |
+> | 🟠 High | `CVE-2026-123874` | 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123874) |
+> | 🟠 High | `CVE-2026-126051` | 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-126051) |
+> | 🟡 Medium | `CVE-2026-123828` | 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123828) |
+> | 🟡 Medium | `CVE-2026-123867` | 22.23.5, 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123867) |
+> | 🟡 Medium | `CVE-2026-123868` | 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123868) |
+> | 🟡 Medium | `CVE-2026-123871` | 22.23.5, 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123871) |
+> | 🟡 Medium | `CVE-2026-123875` | 22.23.5, 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123875) |
+> | 🟡 Medium | `CVE-2026-123877` | 22.23.5, 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123877) |
+> | 🔵 Low | `CVE-2026-123829` | 22.23.5, 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123829) |
+> | 🔵 Low | `CVE-2026-123862` | 22.23.5, 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123862) |
+>
+> </details>
+
+---
 
 ## notebook
 
@@ -26555,11 +26901,14 @@ Last CVE scanned: December 02, 2026
 > numba-0.65.1-cp310-cp310-manylinux_2_34_ppc64le.whl
 > numba-0.65.1-cp311-cp311-manylinux_2_34_ppc64le.whl
 > numba-0.65.1-cp312-cp312-manylinux_2_34_ppc64le.whl
+> numba-0.65.1-cp312-cp312-manylinux_2_39_ppc64le.whl
 > numba-0.65.1-cp313-cp313-manylinux_2_34_ppc64le.whl
+> numba-0.65.1-cp313-cp313-manylinux_2_39_ppc64le.whl
 > numba-0.65.1-cp314-cp314-manylinux_2_34_ppc64le.whl
+> numba-0.65.1-cp314-cp314-manylinux_2_39_ppc64le.whl
 > ```
 >
-> **License:** `0BSD`, `BSD-2-Clause`, `BSD-3-Clause`, `BSD-4-Clause`, `CC-BY-4.0`, `GPL-2.0-or-later`, `GPL-3.0-or-later`, `LGPL-2.0-or-later`, `MIT`, `Python-2.0`
+> **License:** `0BSD`, `BSD-2-Clause`, `BSD-3-Clause`, `BSD-4-Clause`, `CC-BY-4.0`, `GPL-2.0-or-later`, `GPL-3.0-or-later`, `HPND`, `LGPL-2.0-or-later`, `MIT`, `Python-2.0`
 >
 > **CVE:** `✅ None found`
 
@@ -27859,6 +28208,25 @@ Last CVE scanned: December 02, 2026
 > **CVE:** `✅ None found`
 
 ---
+<a id="numpy-254">
+</a>
+
+> ### 2.5.4
+>
+> ```text
+> numpy-2.5.4-cp312-cp312-manylinux_2_34_ppc64le.whl
+> numpy-2.5.4-cp312-cp312-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl
+> numpy-2.5.4-cp313-cp313-manylinux_2_34_ppc64le.whl
+> numpy-2.5.4-cp313-cp313-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl
+> numpy-2.5.4-cp314-cp314-manylinux_2_34_ppc64le.whl
+> numpy-2.5.4-cp314-cp314-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl
+> ```
+>
+> **License:** `0BSD`, `Apache-2.0`, `Apache-2.0 OR LGPL-3.0-only`, `BSD-2-Clause`, `BSD-3-Clause`, `BSD-3-Clause-Open-MPI`, `CC0-1.0`, `GPL-2.0-or-later`, `GPL-3.0-or-later`, `HPND`, `LGPL-2.0-or-later`, `MIT`, `NCSA`, `Zlib`
+>
+> **CVE:** `✅ None found`
+
+---
 
 ## ollama-python-package
 
@@ -28134,6 +28502,21 @@ Last CVE scanned: December 02, 2026
 > | 🟡 Medium | `GO-2026-6859` | 1.26.11, 1.27.4 | [View](https://go.dev/cl/862185) |
 >
 > </details>
+
+---
+<a id="ollama-python-package-04011">
+</a>
+
+> ### 0.40.11
+>
+> ```text
+> ollama_python_package-0.40.11-py3-none-manylinux_2_34_ppc64le.whl
+> ollama_python_package-0.40.11-py3-none-manylinux_2_39_ppc64le.whl
+> ```
+>
+> **License:** `BSD-2-Clause`, `JSON`, `MIT`
+>
+> **CVE:** `✅ None found`
 
 ---
 
@@ -30000,6 +30383,7 @@ Last CVE scanned: December 02, 2026
 > oracledb-2.5.1-cp311-cp311-manylinux_2_34_ppc64le.whl
 > oracledb-2.5.1-cp312-cp312-manylinux_2_34_ppc64le.whl
 > oracledb-2.5.1-cp313-cp313-manylinux_2_34_ppc64le.whl
+> oracledb-2.5.1-cp314-cp314-manylinux_2_34_ppc64le.whl
 > oracledb-2.5.1-cp39-cp39-manylinux_2_34_ppc64le.whl
 > ```
 >
@@ -30022,6 +30406,23 @@ Last CVE scanned: December 02, 2026
 > ```
 >
 > **License:** `Apache-2.0`, `Apache-2.0 OR BSD-3-Clause`, `BSD-3-Clause`, `MIT`, `Python-2.0`, `UPL-1.0`, `UPL-1.0 OR Apache-2.0`
+>
+> **CVE:** `✅ None found`
+
+---
+<a id="oracledb-401">
+</a>
+
+> ### 4.0.1
+>
+> ```text
+> oracledb-4.0.1-cp311-cp311-manylinux_2_34_ppc64le.whl
+> oracledb-4.0.1-cp312-cp312-manylinux_2_34_ppc64le.whl
+> oracledb-4.0.1-cp313-cp313-manylinux_2_34_ppc64le.whl
+> oracledb-4.0.1-cp314-cp314-manylinux_2_34_ppc64le.whl
+> ```
+>
+> **License:** `Apache-2.0`, `Apache-2.0 OR BSD-3-Clause`, `BSD-2-Clause`, `BSD-3-Clause`, `GPL-2.0-only OR BSD-3-Clause`, `MIT`, `MPL-1.0`, `MPL-2.0`, `Python-2.0`, `UPL-1.0`, `UPL-1.0 OR Apache-2.0`
 >
 > **CVE:** `✅ None found`
 
@@ -30731,6 +31132,7 @@ Last CVE scanned: December 02, 2026
 > pandas-2.3.3-cp312-cp312-manylinux_2_24_ppc64le.manylinux_2_28_ppc64le.whl
 > pandas-2.3.3-cp312-cp312-manylinux_2_34_ppc64le.whl
 > pandas-2.3.3-cp313-cp313-manylinux_2_34_ppc64le.whl
+> pandas-2.3.3-cp314-cp314-manylinux_2_34_ppc64le.whl
 > pandas-2.3.3-cp39-cp39-manylinux_2_34_ppc64le.whl
 > ```
 >
@@ -30799,8 +31201,11 @@ Last CVE scanned: December 02, 2026
 > ```text
 > pandas-3.0.1-cp311-cp311-manylinux_2_34_ppc64le.whl
 > pandas-3.0.1-cp312-cp312-manylinux_2_34_ppc64le.whl
+> pandas-3.0.1-cp312-cp312-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl
 > pandas-3.0.1-cp313-cp313-manylinux_2_34_ppc64le.whl
+> pandas-3.0.1-cp313-cp313-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl
 > pandas-3.0.1-cp314-cp314-manylinux_2_34_ppc64le.whl
+> pandas-3.0.1-cp314-cp314-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl
 > ```
 >
 > **License:** `BSD-3-Clause`, `BSD-3-Clause OR Apache-2.0`, `CC-BY-SA-3.0`, `CC-BY-SA-4.0`, `MPL-2.0`, `Python-2.0`
@@ -30904,6 +31309,26 @@ Last CVE scanned: December 02, 2026
 > ```
 >
 > **License:** `BSD-3-Clause`, `BSD-3-Clause OR Apache-2.0`, `CC-BY-SA-3.0`, `CC-BY-SA-4.0`, `MPL-2.0`, `Python-2.0`
+>
+> **CVE:** `✅ None found`
+
+---
+<a id="pandas-310">
+</a>
+
+> ### 3.1.0
+>
+> ```text
+> pandas-3.1.0-cp311-cp311-manylinux_2_34_ppc64le.whl
+> pandas-3.1.0-cp312-cp312-manylinux_2_34_ppc64le.whl
+> pandas-3.1.0-cp312-cp312-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl
+> pandas-3.1.0-cp313-cp313-manylinux_2_34_ppc64le.whl
+> pandas-3.1.0-cp313-cp313-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl
+> pandas-3.1.0-cp314-cp314-manylinux_2_34_ppc64le.whl
+> pandas-3.1.0-cp314-cp314-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl
+> ```
+>
+> **License:** `0BSD`, `Apache-2.0`, `BSD-2-Clause`, `BSD-3-Clause`, `BSD-3-Clause OR Apache-2.0`, `BSL-1.0`, `CC-BY-SA-3.0`, `CC-BY-SA-4.0`, `GPL-1.0-or-later`, `MIT`, `MPL-2.0`, `Python-2.0`, `TCL`
 >
 > **CVE:** `✅ None found`
 
@@ -34570,11 +34995,14 @@ Last CVE scanned: December 02, 2026
 > ```text
 > pillow-13.0.0-cp311-cp311-manylinux_2_34_ppc64le.whl
 > pillow-13.0.0-cp312-cp312-manylinux_2_34_ppc64le.whl
+> pillow-13.0.0-cp312-cp312-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl
 > pillow-13.0.0-cp313-cp313-manylinux_2_34_ppc64le.whl
+> pillow-13.0.0-cp313-cp313-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl
 > pillow-13.0.0-cp314-cp314-manylinux_2_34_ppc64le.whl
+> pillow-13.0.0-cp314-cp314-manylinux_2_38_ppc64le.manylinux_2_39_ppc64le.whl
 > ```
 >
-> **License:** `Apache-2.0`, `BSD-3-Clause`, `CC-BY-4.0`, `CC0-1.0`, `FTL`, `GPL-2.0-or-later`, `GPL-2.0-or-later OR LGPL-2.0-or-later`, `IJG`, `LGPL-2.0-or-later`, `MIT`, `MIT-CMU`, `Python-2.0`, `Zlib`
+> **License:** `Apache-2.0`, `BSD-3-Clause`, `BSD-4-Clause`, `CC-BY-4.0`, `CC0-1.0`, `FTL`, `GPL-2.0-or-later`, `GPL-2.0-or-later OR LGPL-2.0-or-later`, `IJG`, `LGPL-2.0-or-later`, `LGPL-2.1-or-later`, `MIT`, `MIT-CMU`, `MIT-Modern-Variant`, `MIT-open-group`, `MPL-2.0`, `Python-2.0`, `X11`, `Zlib`
 >
 > **CVE:** `✅ None found`
 
@@ -36764,11 +37192,14 @@ Last CVE scanned: December 02, 2026
 > pyarrow-24.0.0-cp310-cp310-manylinux_2_34_ppc64le.whl
 > pyarrow-24.0.0-cp311-cp311-manylinux_2_34_ppc64le.whl
 > pyarrow-24.0.0-cp312-cp312-manylinux_2_34_ppc64le.whl
+> pyarrow-24.0.0-cp312-cp312-manylinux_2_39_ppc64le.whl
 > pyarrow-24.0.0-cp313-cp313-manylinux_2_34_ppc64le.whl
+> pyarrow-24.0.0-cp313-cp313-manylinux_2_39_ppc64le.whl
 > pyarrow-24.0.0-cp314-cp314-manylinux_2_34_ppc64le.whl
+> pyarrow-24.0.0-cp314-cp314-manylinux_2_39_ppc64le.whl
 > ```
 >
-> **License:** `0BSD`, `Apache-2.0`, `Apache-2.0 OR MIT`, `Apache-2.0 WITH LLVM-exception`, `BSD-2-Clause`, `BSD-3-Clause`, `BSD-3-Clause OR Apache-2.0`, `BSL-1.0`, `CC-BY-3.0`, `CC-BY-4.0`, `CC0-1.0`, `GPL-2.0-or-later`, `JSON`, `LGPL-2.0-or-later`, `libselinux-1.0`, `MIT`, `MIT OR Apache-2.0`, `MPL-2.0`, `NTP`, `OpenSSL`, `Python-2.0`, `WTFPL`, `Zlib`, `ZPL-2.1`
+> **License:** `0BSD`, `Apache-2.0`, `Apache-2.0 OR MIT`, `Apache-2.0 WITH LLVM-exception`, `BSD-2-Clause`, `BSD-3-Clause`, `BSD-3-Clause OR Apache-2.0`, `BSL-1.0`, `CC-BY-3.0`, `CC-BY-4.0`, `CC0-1.0`, `curl`, `GPL-2.0-or-later`, `GPL-3.0-or-later`, `JSON`, `LGPL-2.0-or-later`, `LGPL-3.0-or-later`, `libselinux-1.0`, `MIT`, `MIT OR Apache-2.0`, `MPL-2.0`, `NTP`, `OpenSSL`, `Python-2.0`, `WTFPL`, `Zlib`, `ZPL-2.1`
 >
 > **CVE:** `✅ None found`
 
@@ -40514,7 +40945,7 @@ Last CVE scanned: December 02, 2026
 > re2-20220401+ppc64le1-py3-none-manylinux_2_34_ppc64le.whl
 > ```
 >
-> **License:** `BSD-3-Clause`, `bsd-3-clause`
+> **License:** `bsd-3-clause`, `BSD-3-Clause`
 >
 > **CVE:** `✅ None found`
 
@@ -41003,9 +41434,13 @@ Last CVE scanned: December 02, 2026
 >
 > ```text
 > ruamel_yaml_clib-0.2.15-cp310-cp310-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl
+> ruamel_yaml_clib-0.2.15-cp311-cp311-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl
 > ruamel_yaml_clib-0.2.15-cp311-cp311-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl
+> ruamel_yaml_clib-0.2.15-cp312-cp312-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl
 > ruamel_yaml_clib-0.2.15-cp312-cp312-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl
+> ruamel_yaml_clib-0.2.15-cp313-cp313-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl
 > ruamel_yaml_clib-0.2.15-cp313-cp313-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl
+> ruamel_yaml_clib-0.2.15-cp314-cp314-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_34_ppc64le.whl
 > ruamel_yaml_clib-0.2.15-cp314-cp314-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl
 > ```
 >
@@ -41812,6 +42247,23 @@ Last CVE scanned: December 02, 2026
 > ```
 >
 > **License:** `Apache-2.0`, `BSD-2-Clause`, `BSD-3-Clause`, `CC-BY-2.0`, `GPL-2.0-or-later`, `GPL-3.0-or-later`, `HPND`, `LGPL-2.0-or-later`, `MIT`, `Python-2.0`
+>
+> **CVE:** `✅ None found`
+
+---
+<a id="scikit-learn-191">
+</a>
+
+> ### 1.9.1
+>
+> ```text
+> scikit_learn-1.9.1-cp311-cp311-manylinux_2_34_ppc64le.whl
+> scikit_learn-1.9.1-cp312-cp312-manylinux_2_34_ppc64le.whl
+> scikit_learn-1.9.1-cp313-cp313-manylinux_2_34_ppc64le.whl
+> scikit_learn-1.9.1-cp314-cp314-manylinux_2_34_ppc64le.whl
+> ```
+>
+> **License:** `Apache-2.0`, `BSD-2-Clause`, `BSD-3-Clause`, `CC-BY-2.0`, `GPL-2.0-or-later`, `GPL-3.0-or-later`, `LGPL-2.0-or-later`, `MIT`, `Python-2.0`
 >
 > **CVE:** `✅ None found`
 
@@ -43629,6 +44081,23 @@ Last CVE scanned: December 02, 2026
 > </details>
 
 ---
+<a id="snowflake-connector-python-480">
+</a>
+
+> ### 4.8.0
+>
+> ```text
+> snowflake_connector_python-4.8.0-cp311-cp311-manylinux_2_34_ppc64le.whl
+> snowflake_connector_python-4.8.0-cp312-cp312-manylinux_2_34_ppc64le.whl
+> snowflake_connector_python-4.8.0-cp313-cp313-manylinux_2_34_ppc64le.whl
+> snowflake_connector_python-4.8.0-cp314-cp314-manylinux_2_34_ppc64le.whl
+> ```
+>
+> **License:** `Apache-2.0`, `BSD-3-Clause`, `MIT`, `Python-2.0`
+>
+> **CVE:** `✅ None found`
+
+---
 
 ## softlayer
 
@@ -44534,6 +45003,23 @@ Last CVE scanned: December 02, 2026
 
 ---
 
+## sudachipy
+
+<a id="sudachipy-070">
+</a>
+
+> ### 0.7.0
+>
+> ```text
+> sudachipy-0.7.0-cp310-abi3-manylinux_2_34_ppc64le.whl
+> ```
+>
+> **License:** `Apache-2.0`, `Apache-2.0 OR MIT`, `BSL-1.0`, `LLVM-exception`, `MIT OR Apache-2.0`, `Unlicense`
+>
+> **CVE:** `✅ None found`
+
+---
+
 ## sympy
 
 <a id="sympy-1111">
@@ -45398,6 +45884,23 @@ Last CVE scanned: December 02, 2026
 > thinc-8.3.6+ppc64le1-cp312-cp312-manylinux_2_34_ppc64le.whl
 > thinc-8.3.6+ppc64le1-cp313-cp313-manylinux_2_34_ppc64le.whl
 > thinc-8.3.6+ppc64le1-cp39-cp39-manylinux_2_34_ppc64le.whl
+> ```
+>
+> **License:** `MIT`
+>
+> **CVE:** `✅ None found`
+
+---
+<a id="thinc-8313">
+</a>
+
+> ### 8.3.13
+>
+> ```text
+> thinc-8.3.13-cp311-cp311-manylinux_2_34_ppc64le.whl
+> thinc-8.3.13-cp312-cp312-manylinux_2_34_ppc64le.whl
+> thinc-8.3.13-cp313-cp313-manylinux_2_34_ppc64le.whl
+> thinc-8.3.13-cp314-cp314-manylinux_2_34_ppc64le.whl
 > ```
 >
 > **License:** `MIT`
@@ -49008,6 +49511,22 @@ Last CVE scanned: December 02, 2026
 > **CVE:** `✅ None found`
 
 ---
+<a id="triton-371">
+</a>
+
+> ### 3.7.1
+>
+> ```text
+> triton-3.7.1-cp312-cp312-manylinux_2_39_ppc64le.whl
+> triton-3.7.1-cp313-cp313-manylinux_2_39_ppc64le.whl
+> triton-3.7.1-cp314-cp314-manylinux_2_39_ppc64le.whl
+> ```
+>
+> **License:** `MIT`, `NCSA`
+>
+> **CVE:** `✅ None found`
+
+---
 
 ## truststore
 
@@ -49411,6 +49930,23 @@ Last CVE scanned: December 02, 2026
 > **CVE:** `✅ None found`
 
 ---
+<a id="ujson-600">
+</a>
+
+> ### 6.0.0
+>
+> ```text
+> ujson-6.0.0-cp311-cp311-manylinux_2_24_ppc64le.manylinux_2_34_ppc64le.whl
+> ujson-6.0.0-cp312-cp312-manylinux_2_24_ppc64le.manylinux_2_34_ppc64le.whl
+> ujson-6.0.0-cp313-cp313-manylinux_2_24_ppc64le.manylinux_2_34_ppc64le.whl
+> ujson-6.0.0-cp314-cp314-manylinux_2_24_ppc64le.manylinux_2_34_ppc64le.whl
+> ```
+>
+> **License:** `BSD-3-Clause`, `TCL`
+>
+> **CVE:** `✅ None found`
+
+---
 
 ## unicodedata2
 
@@ -49750,6 +50286,23 @@ Last CVE scanned: December 02, 2026
 > uvloop-0.22.1+ppc64le2-cp310-cp310-manylinux_2_34_ppc64le.whl
 > uvloop-0.22.1+ppc64le2-cp311-cp311-manylinux_2_34_ppc64le.whl
 > uvloop-0.22.1+ppc64le2-cp312-cp312-manylinux_2_34_ppc64le.whl
+> ```
+>
+> **License:** `Apache-2.0`, `MIT`, `MIT OR Apache-2.0`
+>
+> **CVE:** `✅ None found`
+
+---
+<a id="uvloop-0230">
+</a>
+
+> ### 0.23.0
+>
+> ```text
+> uvloop-0.23.0-cp311-cp311-manylinux_2_34_ppc64le.whl
+> uvloop-0.23.0-cp312-cp312-manylinux_2_34_ppc64le.whl
+> uvloop-0.23.0-cp313-cp313-manylinux_2_34_ppc64le.whl
+> uvloop-0.23.0-cp314-cp314-manylinux_2_34_ppc64le.whl
 > ```
 >
 > **License:** `Apache-2.0`, `MIT`, `MIT OR Apache-2.0`
