@@ -1,8 +1,8 @@
 # DevPi Wheels Index
 
-Last updated: December 03, 2026
+Last updated: December 09, 2026
 
-Last CVE scanned: December 03, 2026
+Last CVE scanned: December 09, 2026
 
 ---
 
@@ -969,6 +969,7 @@ Last CVE scanned: December 03, 2026
 <tr><td><a href="#docling-parse-562"><code>5.6.2</code></a></td><td><a href="#docling-parse-562ppc64le1"><code>5.6.2+ppc64le1</code></a></td><td><a href="#docling-parse-570"><code>5.7.0</code></a></td><td><a href="#docling-parse-570ppc64le1"><code>5.7.0+ppc64le1</code></a></td><td><a href="#docling-parse-580"><code>5.8.0</code></a></td><td><a href="#docling-parse-580ppc64le1"><code>5.8.0+ppc64le1</code></a></td></tr>
 <tr><td><a href="#docling-parse-5110"><code>5.11.0</code></a></td><td><a href="#docling-parse-5110ppc64le1"><code>5.11.0+ppc64le1</code></a></td><td><a href="#docling-parse-620"><code>6.2.0</code></a></td><td><a href="#docling-parse-620ppc64le1"><code>6.2.0+ppc64le1</code></a></td><td><a href="#docling-parse-700"><code>7.0.0</code></a></td><td><a href="#docling-parse-760"><code>7.6.0</code></a></td></tr>
 <tr><td><a href="#docling-parse-790"><code>7.9.0</code></a></td><td><a href="#docling-parse-7150"><code>7.15.0</code></a></td><td><a href="#docling-parse-7160"><code>7.16.0</code></a></td><td><a href="#docling-parse-7200"><code>7.20.0</code></a></td><td><a href="#docling-parse-7222"><code>7.22.2</code></a></td><td><a href="#docling-parse-7230"><code>7.23.0</code></a></td></tr>
+<tr><td><a href="#docling-parse-7280"><code>7.28.0</code></a></td><td></td><td></td><td></td><td></td><td></td></tr>
 </table>
 
 </details>
@@ -13977,6 +13978,23 @@ Last CVE scanned: December 03, 2026
 > docling_parse-7.23.0-cp312-cp312-manylinux_2_34_ppc64le.whl
 > docling_parse-7.23.0-cp313-cp313-manylinux_2_34_ppc64le.whl
 > docling_parse-7.23.0-cp314-cp314-manylinux_2_34_ppc64le.whl
+> ```
+>
+> **License:** `Apache-2.0`, `BSD-3-Clause`, `MIT`
+>
+> **CVE:** `✅ None found`
+
+---
+<a id="docling-parse-7280">
+</a>
+
+> ### 7.28.0
+>
+> ```text
+> docling_parse-7.28.0-cp311-cp311-manylinux_2_34_ppc64le.whl
+> docling_parse-7.28.0-cp312-cp312-manylinux_2_34_ppc64le.whl
+> docling_parse-7.28.0-cp313-cp313-manylinux_2_34_ppc64le.whl
+> docling_parse-7.28.0-cp314-cp314-manylinux_2_34_ppc64le.whl
 > ```
 >
 > **License:** `Apache-2.0`, `BSD-3-Clause`, `MIT`

@@ -167,8 +167,8 @@ cryptography==49.0.0
 cryptography==49.0.0+ppc64le1
 cryptography==50.0.0
 cryptography==50.0.1
-cx-oracle==8.3.0
 cx-Oracle==8.3.0
+cx-oracle==8.3.0
 cx-oracle==8.3.0+ppc64le2
 cykhash==2.0.0
 cymem==2.0.13
@@ -209,6 +209,7 @@ docling-parse==7.16.0
 docling-parse==7.20.0
 docling-parse==7.22.2
 docling-parse==7.23.0
+docling-parse==7.28.0
 docling-parse==7.6.0
 docling-parse==7.9.0
 duckdb==1.4.3
