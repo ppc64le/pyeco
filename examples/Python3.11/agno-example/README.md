@@ -1,7 +1,7 @@
 ## Purpose: Demonstrates basic Agno agent functionality with simple, self-contained examples.
 
 ### Packages used:
-- agno==2.6.13
+- agno
 
 ### Python Version:
 - Python 3.11
