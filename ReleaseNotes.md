@@ -43,19 +43,19 @@ Detailed package license information and CVE disclosures are available at
 
 | Package | Version | Python Versions | Compatible Torch Version |
 |---------|---------|-----------------|-------------------------|
-| **torchvision** | 0.22.1 | 3.11, 3.13 | 2.6.0 |
+| **torchvision** | 0.22.1 | 3.11, | 2.6.0 |
 | **torchvision** | 0.24.0 | 3.11 | 2.9.0 |
 | **torchvision** | 0.24.1 | 3.12 | 2.9.x |
-| **torchvision** | 0.24.1 | 3.11, 3.12, 3.13, 3.14 | 2.9.x |
-| **torchvision** | 0.25.0 | 3.11, 3.14 | 2.9.0 |
+| **torchvision** | 0.24.1 | 3.11, 3.12 | 2.9.x |
+| **torchvision** | 0.25.0 | 3.11 | 2.9.0 |
 | **torchtext** | 0.15.2 | 3.12 | 2.8.0 |
 | **torchtext** | 0.16.2 | 3.11 | 2.8.0 |
-| **torchtext** | 0.18.0 | 3.11, 3.12, 3.13 | 2.8.0 |
+| **torchtext** | 0.18.0 | 3.11, 3.12 | 2.8.0 |
 | **torchaudio** | 2.6.0 | 3.11, 3.12 | 2.6.0 |
-| **torchaudio** | 2.7.1 | 3.11, 3.12, 3.13 | 2.7.1 |
+| **torchaudio** | 2.7.1 | 3.11, 3.12 | 2.7.1 |
 | **torchaudio** | 2.8.0 | 3.12 | 2.8.0 |
-| **torchaudio** | 2.9.0 | 3.11, 3.12, 3.13, 3.14 | 2.9.0 |
-| **torchaudio** | 2.9.1 | 3.11, 3.12, 3.13, 3.14 | 2.9.1 |
+| **torchaudio** | 2.9.0 | 3.11, 3.12 | 2.9.0 |
+| **torchaudio** | 2.9.1 | 3.11, 3.12 | 2.9.1 |
 
 For complete version compatibility information between PyTorch and its domain libraries, see the [PyTorch - Domain libraries version compatibility matrix](https://github.com/pytorch/pytorch/wiki/PyTorch-Versions)
 
@@ -89,7 +89,6 @@ The following packages require **setuptools < 81** and may not function correctl
 
 ### Python Version Support
 - **onnxruntime 1.29.0:** Works on Python 3.11 and later.
-- **openrag 0.7.1:** Works on Python 3.13 and later.
 
 ### Missing Pre-built Wheels for Some Dependencies
 Some packages in this release do not have pre-built wheels available for certain dependencies.
@@ -101,7 +100,6 @@ Compilation requires the following development tools:
 - `g++`
 - Python development headers
 - Rust and Cargo (required for apache-airflow)
-- `cmake` (required for vllm 0.29.0 and 0.30.0 on Python 3.14)
 
 **Affected packages:**
 - ansible_rulebook 1.1.*
@@ -116,7 +114,6 @@ Compilation requires the following development tools:
 - tensorflow 2.14.1
 - tensorflow-text 2.14.0
 - uvtools
-- vllm 0.29.0, 0.30.0 (Python 3.14; requires gcc and cmake)
 - apache-airflow (requires Rust and Cargo)
 
 ## 🔧 Troubleshooting
