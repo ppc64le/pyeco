@@ -6,8 +6,8 @@ This repository provides example scripts to validate the installation, configura
 ---
 
 ## Packages Used
-- `ollama-python-package==0.13.5+ppc64le1` — Power10-only wheel (bundled Ollama binary + shared libraries)
-- `wrapt==1.17.3+ppc64le1` — for logging and timing decorators
+- `ollama-python-package` — Power10-only wheel (bundled Ollama binary + shared libraries)
+- `wrapt` — for logging and timing decorators
 
 ---
 
