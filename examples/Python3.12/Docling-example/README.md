@@ -6,11 +6,11 @@
 - No Ollama server required — model weights are loaded directly into Python, just like `AutoModelForCausalLM.from_pretrained(...)` in the Granite-with-pytorch example
 
 ### Packages used:
-- docling==2.100.0
-- docling-parse==6.2.0
-- torch==2.11.0
-- torchvision==0.26.0
-- transformers==4.57.1
+- docling
+- docling-parse
+- torch
+- torchvision
+- transformers
 
 ### Python Version:
 - Python 3.12
