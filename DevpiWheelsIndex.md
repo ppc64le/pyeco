@@ -2,7 +2,7 @@
 
 Last updated: December 15, 2026
 
-Last CVE scanned: December 15, 2026
+Last CVE scanned: December 09, 2026
 
 ---
 
