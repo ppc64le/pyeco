@@ -25,6 +25,7 @@ async-timeout==5.0.1+ppc64le1
 autovizwidget==0.20.0+ppc64le1
 autovizwidget==0.22.0+ppc64le1
 awx==24.6.1+ppc64le1
+azure-core-cpp==1.16.3
 azure-mgmt-authorization==4.0.0+ppc64le1
 azure-mgmt-batch==18.0.0+ppc64le1
 azure-mgmt-cdn==13.1.1+ppc64le1
