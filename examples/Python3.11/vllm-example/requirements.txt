@@ -123,5 +123,5 @@ vllm==0.30.0+cpu
 watchfiles==0.21.0
 websockets==16.0
 wrapt==2.1.2
-xgrammar==0.2.3
+xgrammar==0.2.8
 yarl==1.23.0
