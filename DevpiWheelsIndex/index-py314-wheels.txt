@@ -676,6 +676,7 @@ xgrammar==0.2.1
 xgrammar==0.2.1+ppc64le1
 xgrammar==0.2.3
 xgrammar==0.2.4
+xgrammar==0.2.8
 yarl==1.21.0
 yarl==1.21.0+ppc64le1
 yarl==1.23.0
