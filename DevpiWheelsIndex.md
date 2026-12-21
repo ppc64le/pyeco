@@ -1,8 +1,8 @@
 # DevPi Wheels Index
 
-Last updated: December 09, 2026
+Last updated: December 18, 2026
 
-Last CVE scanned: December 09, 2026
+Last CVE scanned: December 18, 2026
 
 ---
 
@@ -4052,7 +4052,7 @@ Last CVE scanned: December 09, 2026
 <table>
 <tr><td><a href="#xgrammar-0118"><code>0.1.18</code></a></td><td><a href="#xgrammar-0118ppc64le1"><code>0.1.18+ppc64le1</code></a></td><td><a href="#xgrammar-0125"><code>0.1.25</code></a></td><td><a href="#xgrammar-0125ppc64le1"><code>0.1.25+ppc64le1</code></a></td><td><a href="#xgrammar-0129"><code>0.1.29</code></a></td><td><a href="#xgrammar-0129ppc64le1"><code>0.1.29+ppc64le1</code></a></td></tr>
 <tr><td><a href="#xgrammar-0133"><code>0.1.33</code></a></td><td><a href="#xgrammar-0133ppc64le1"><code>0.1.33+ppc64le1</code></a></td><td><a href="#xgrammar-020"><code>0.2.0</code></a></td><td><a href="#xgrammar-020ppc64le1"><code>0.2.0+ppc64le1</code></a></td><td><a href="#xgrammar-021"><code>0.2.1</code></a></td><td><a href="#xgrammar-021ppc64le1"><code>0.2.1+ppc64le1</code></a></td></tr>
-<tr><td><a href="#xgrammar-023"><code>0.2.3</code></a></td><td><a href="#xgrammar-024"><code>0.2.4</code></a></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><a href="#xgrammar-023"><code>0.2.3</code></a></td><td><a href="#xgrammar-024"><code>0.2.4</code></a></td><td><a href="#xgrammar-028"><code>0.2.8</code></a></td><td></td><td></td><td></td></tr>
 </table>
 
 </details>
@@ -40963,7 +40963,7 @@ Last CVE scanned: December 09, 2026
 > re2-20220401+ppc64le1-py3-none-manylinux_2_34_ppc64le.whl
 > ```
 >
-> **License:** `bsd-3-clause`, `BSD-3-Clause`
+> **License:** `BSD-3-Clause`, `bsd-3-clause`
 >
 > **CVE:** `✅ None found`
 
@@ -54131,6 +54131,23 @@ Last CVE scanned: December 09, 2026
 > xgrammar-0.2.4-cp312-cp312-manylinux_2_34_ppc64le.whl
 > xgrammar-0.2.4-cp313-cp313-manylinux_2_34_ppc64le.whl
 > xgrammar-0.2.4-cp314-cp314-manylinux_2_34_ppc64le.whl
+> ```
+>
+> **License:** `Apache-2.0`
+>
+> **CVE:** `✅ None found`
+
+---
+<a id="xgrammar-028">
+</a>
+
+> ### 0.2.8
+>
+> ```text
+> xgrammar-0.2.8-cp311-cp311-manylinux_2_34_ppc64le.whl
+> xgrammar-0.2.8-cp312-cp312-manylinux_2_34_ppc64le.whl
+> xgrammar-0.2.8-cp313-cp313-manylinux_2_34_ppc64le.whl
+> xgrammar-0.2.8-cp314-cp314-manylinux_2_34_ppc64le.whl
 > ```
 >
 > **License:** `Apache-2.0`
