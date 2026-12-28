@@ -240,6 +240,7 @@ httptools==0.8.0
 httptools==0.8.0+ppc64le1
 ibm-db==3.2.9
 ibm-db==3.2.9+ppc64le1
+ibm-db==3.4.0
 ijson==3.5.0
 ijson==3.5.0+ppc64le1
 ijson==3.5.1

@@ -395,6 +395,7 @@ ibm-db==3.2.7
 ibm-db==3.2.7+ppc64le1
 ibm-db==3.2.9
 ibm-db==3.2.9+ppc64le1
+ibm-db==3.4.0
 ijson==3.3.0
 ijson==3.3.0+ppc64le1
 ijson==3.4.0

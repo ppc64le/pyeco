@@ -1,8 +1,8 @@
 # DevPi Wheels Index
 
-Last updated: December 18, 2026
+Last updated: December 24, 2026
 
-Last CVE scanned: December 18, 2026
+Last CVE scanned: December 24, 2026
 
 ---
 
@@ -1475,7 +1475,7 @@ Last CVE scanned: December 18, 2026
 
 <table>
 <tr><td><a href="#ibm-db-323"><code>3.2.3</code></a></td><td><a href="#ibm-db-323ppc64le1"><code>3.2.3+ppc64le1</code></a></td><td><a href="#ibm-db-325"><code>3.2.5</code></a></td><td><a href="#ibm-db-325ppc64le1"><code>3.2.5+ppc64le1</code></a></td><td><a href="#ibm-db-326"><code>3.2.6</code></a></td><td><a href="#ibm-db-326ppc64le2"><code>3.2.6+ppc64le2</code></a></td></tr>
-<tr><td><a href="#ibm-db-327"><code>3.2.7</code></a></td><td><a href="#ibm-db-327ppc64le1"><code>3.2.7+ppc64le1</code></a></td><td><a href="#ibm-db-329"><code>3.2.9</code></a></td><td><a href="#ibm-db-329ppc64le1"><code>3.2.9+ppc64le1</code></a></td><td></td><td></td></tr>
+<tr><td><a href="#ibm-db-327"><code>3.2.7</code></a></td><td><a href="#ibm-db-327ppc64le1"><code>3.2.7+ppc64le1</code></a></td><td><a href="#ibm-db-329"><code>3.2.9</code></a></td><td><a href="#ibm-db-329ppc64le1"><code>3.2.9+ppc64le1</code></a></td><td><a href="#ibm-db-340"><code>3.4.0</code></a></td><td></td></tr>
 </table>
 
 </details>
@@ -19914,6 +19914,23 @@ Last CVE scanned: December 18, 2026
 > ```
 >
 > **License:** `Apache-1.1`, `Apache-2.0`, `BSD-3-Clause`, `GPL-1.0-or-later`, `GPL-2.0-only`, `GPL-2.0-or-later`, `ICU`, `LGPL-2.0-or-later`, `LGPL-2.1-only`, `libselinux-1.0`, `MIT`, `OpenSSL`, `OpenSSL-standalone`, `SSLeay-standalone`, `Zlib`
+>
+> **CVE:** `✅ None found`
+
+---
+<a id="ibm-db-340">
+</a>
+
+> ### 3.4.0
+>
+> ```text
+> ibm_db-3.4.0-cp311-cp311-manylinux_2_34_ppc64le.whl
+> ibm_db-3.4.0-cp312-cp312-manylinux_2_34_ppc64le.whl
+> ibm_db-3.4.0-cp313-cp313-manylinux_2_34_ppc64le.whl
+> ibm_db-3.4.0-cp314-cp314-manylinux_2_34_ppc64le.whl
+> ```
+>
+> **License:** `Apache-1.1`, `Apache-2.0`, `GPL-1.0-or-later`, `ICU`, `libselinux-1.0`, `OpenSSL`, `OpenSSL-standalone`, `SSLeay-standalone`, `Zlib`
 >
 > **CVE:** `✅ None found`
 
