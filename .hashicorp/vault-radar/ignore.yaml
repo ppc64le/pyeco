@@ -1,0 +1,5 @@
+# Block Secrets ignore rules. Paths are relative to the repository root.
+
+# Index files list pip package pins, not credentials
+- paths:
+    - "DevpiWheelsIndex/index-*.txt"
